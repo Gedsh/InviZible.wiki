@@ -1,4 +1,7 @@
 * [Home](https://github.com/Gedsh/InviZible/wiki)
+  * [Overview](#overview)
+  * [Requirements](#requirements)
+  * [Installation](#installation)
 * [Operation Modes](https://github.com/Gedsh/InviZible/wiki/Operation-Modes)
   * [Root mode](https://github.com/Gedsh/InviZible/wiki/Root-mode)
   * [Proxy mode (no root required)](https://github.com/Gedsh/InviZible/wiki/Proxy-mode-(no-root-required))
