@@ -26,5 +26,5 @@ InviZible application is very flexible and can be used by everyone with the defa
 * Install InviZible like any other android application
 * It may be required temporarily enable "Unknown sources"
 * Open the installed app and allow root access, if you have one.
-* Allow to complete еру installation
+* Allow to complete the installation
 * InviZible is ready to use
