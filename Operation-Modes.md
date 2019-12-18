@@ -12,5 +12,8 @@ InviZible can be used with device that has no root access, only in **"proxy mode
 
 InviZible redirects and allows/blocks various parts of the internet traffic depending on the running modules, and switch position: _MENU -> Fast Settings -> Route All traffic through Tor_
 
-**Only DNSCrypt running:**
+**Only DNSCrypt is running:**
 InviZible encrypts DNS queries and sends them to the selected DNSCrypt server. It is possible to change DNSCrypt server: _MENU -> Fast Settings -> Select DNSCrypt server_. Depending on the selected server, ads, malicious sites, and tracking may be blocked.
+
+**DNSCrypt and Tor are running (Route All traffic through Tor OFF):**
+InviZible encrypts DNS queries and sends them to the selected DNSCrypt server. You can add web sites, applications to use them with Tor: _MENU -> Fast Settings -> Select WebSites, Applications_
