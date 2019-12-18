@@ -1,7 +1,5 @@
 # Welcome to the InviZible wiki!
 
-## [Download the latest release](https://github.com/Gedsh/InviZible/releases/latest)
-
 ## Overview
 
 InviZible Pro is an open-source android application. It can protect your internet privacy and security with well-known solutions such as [DNSCrypt](https://dnscrypt.info), [Tor](https://www.torproject.org) and [Purple I2P](https://i2pd.website/) which are used as modules. You can use them all together or activate only one or two at once. InviZible app combines its potential in the best way to achieve comfortable and secure use of the internet.
