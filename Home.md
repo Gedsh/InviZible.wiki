@@ -20,3 +20,11 @@ InviZible application is very flexible and can be used by everyone with the defa
 * ARM processor
 * Rooted device for full functionality
 * Busybox recommended if you root user
+
+## Installation
+
+* Install InviZible like any other android application
+* It may be required temporarily enable "Unknown sources"
+* Open the installed app and allow root access, if you have one.
+* Allow to complete еру installation
+* InviZible is ready to use
