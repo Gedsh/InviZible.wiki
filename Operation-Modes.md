@@ -20,4 +20,14 @@ InviZible encrypts DNS queries and sends them to the selected DNSCrypt server. Y
 
 **DNSCrypt and Tor are running (Route All traffic through Tor ON):**
 InviZible encrypts DNS queries and sends them to the selected DNSCrypt server. All tcp internet traffic goes through Tor. 
-You can add sites, applications to use them without Tor: _MENU -> Fast Settings -> Exclude WebSites, Applications._ All other internet traffic is blocked.
+You can add sites, applications to use them without Tor: _MENU -> Fast Settings -> Exclude WebSites, Applications._ You have access to onion sites from any browser. All other internet traffic is blocked.
+
+**DNSCrypt and Purple I2P are running:**
+InviZible encrypts DNS queries and sends them to the selected DNSCrypt server. You have access to i2p sites from any browser.
+
+**DNSCrypt, Tor and Purple I2P are running (Route All traffic through Tor OFF):**
+InviZible encrypts DNS queries and sends them to the selected DNSCrypt server. You can add sites, applications to use them with Tor: _MENU -> Fast Settings -> Select WebSites, Applications._ You have access to onion and i2p sites from any browser.
+
+**DNSCrypt, Tor and Purple I2P are running (Route All traffic through Tor ON):**
+InviZible encrypts DNS queries and sends them to the selected DNSCrypt server. All tcp internet traffic goes through Tor. 
+You can add sites, applications to use them without Tor: _MENU -> Fast Settings -> Exclude WebSites, Applications._ You have access to onion and i2p sites from any browser. All other internet traffic is blocked.
