@@ -2,11 +2,11 @@
 
 * Start DNSCrypt:
 
-![](https://github.com/Gedsh/InviZible/blob/anonymized_dns/WiKi/Screenshots/InviZible-pDNSf/Screenshot_invizible_pdnsf_1.png)
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-pDNSf/Screenshot_invizible_pdnsf_1.png)
 
 * Configure pDNSf to use DNSCrypt:
 
-![](https://github.com/Gedsh/InviZible/blob/anonymized_dns/WiKi/Screenshots/InviZible-pDNSf/Screenshot_invizible_pdnsf_2.png)
-![](https://github.com/Gedsh/InviZible/blob/anonymized_dns/WiKi/Screenshots/InviZible-pDNSf/Screenshot_invizible_pdnsf_3.png)
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-pDNSf/Screenshot_invizible_pdnsf_2.png)
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-pDNSf/Screenshot_invizible_pdnsf_3.png)
 
 DNSCrypt can block ads, malicious sites, and prevent DNS tracking.
