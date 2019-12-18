@@ -5,7 +5,7 @@
 * [Operation Modes](https://github.com/Gedsh/InviZible/wiki/Operation-Modes)
   * [Root mode](https://github.com/Gedsh/InviZible/wiki/Root-mode)
   * [Proxy mode (no root required)](https://github.com/Gedsh/InviZible/wiki/Proxy-mode-(no-root-required))
-    * [InviZible and NetGuard firewal](https://github.com/Gedsh/InviZible/wiki/InviZible-and-NetGuard-firewall)
+    * [InviZible and NetGuard firewall](https://github.com/Gedsh/InviZible/wiki/InviZible-and-NetGuard-firewall)
     * [InviZible and personalDNSfilter](https://github.com/Gedsh/InviZible/wiki/InviZible-and-personalDNSfilter)
     * [InviZible - Tor and Firefox browser](https://github.com/Gedsh/InviZible/wiki/InviZible---Tor-and-Firefox-browser)
     * [InviZible - I2P and Firefox browser](https://github.com/Gedsh/InviZible/wiki/InviZible-I2P-and-Firefox-browser)
