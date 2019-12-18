@@ -1,6 +1,6 @@
-### [Home](https://github.com/Gedsh/InviZible/wiki)
+[Home](https://github.com/Gedsh/InviZible/wiki)
 
-### [Operation Modes](https://github.com/Gedsh/InviZible/wiki/Operation-Modes)
+[Operation Modes](https://github.com/Gedsh/InviZible/wiki/Operation-Modes)
 * [Root mode](https://github.com/Gedsh/InviZible/wiki/Root-mode)
 * [Proxy mode (no root required)](https://github.com/Gedsh/InviZible/wiki/Proxy-mode-(no-root-required))
   * [InviZible and NetGuard firewal](https://github.com/Gedsh/InviZible/wiki/InviZible-and-NetGuard-firewall)
