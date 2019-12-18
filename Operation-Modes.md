@@ -7,3 +7,10 @@ InviZible can be used with device that has no root access, only in **"proxy mode
 **"Root mode"** uses iptables to redirect internet traffic to InviZible modules such as DNSCrypt, Tor and Purple I2P. Also, using iptables can prevent unwanted data leakage. With **"root mode"** you can use InviZible for entire device or for individual applications, or even for individual IP addresses.
 
 **"Proxy mode"** does not use iptables, so you should use applications with proxy support, such as the [Firefox](https://f-droid.org/en/packages/org.mozilla.fennec_fdroid) browser or [Telegram](https://f-droid.org/en/packages/org.telegram.messenger/) messenger, to redirect internet traffic from these applications to InviZible modules. Or you can use applications that can create their own local VPN tunnel to redirect all of the device's internet traffic to InviZible modules. Here are a few applications: [NetGuard](https://github.com/M66B/NetGuard) firewall, [personalDNSfilter](https://github.com/IngoZenz/personaldnsfilter) DNS filter proxy.
+
+## Root mode
+
+InviZible redirects and allows/blocks various parts of the internet traffic depending on the running modules, and switch position: _MENU -> Fast Settings -> Route All traffic through Tor_
+
+**Only DNSCrypt running:**
+InviZible encrypts DNS queries and sends them to the selected DNSCrypt server. It is possible to change DNSCrypt server: _MENU -> Fast Settings -> Select DNSCrypt server_. Depending on the selected server, ads, malicious sites, and tracking may be blocked.
