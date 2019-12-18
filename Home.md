@@ -28,3 +28,5 @@ InviZible application is very flexible and can be used by everyone with the defa
 * Open the installed app and allow root access, if you have one.
 * Allow to complete the installation
 * InviZible is ready to use
+
+_This product is produced independently from the Tor®, DNSCrypt, Purple I2P software and carries no guarantee from The Above Projects about quality, suitability or anything else._
