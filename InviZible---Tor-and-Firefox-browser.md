@@ -7,7 +7,6 @@
 * Configure Firefox to use Tor:
 
 ![](https://github.com/Gedsh/InviZible/blob/anonymized_dns/WiKi/Screenshots/InviZible-Tor-Firefox/Screenshot_invizible_tor_firefox_2.png)
-
 ![](https://github.com/Gedsh/InviZible/blob/anonymized_dns/WiKi/Screenshots/InviZible-Tor-Firefox/Screenshot_invizible_tor_firefox_3.png)
 
 If you want access to onion sites, please configure the following:
