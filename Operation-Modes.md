@@ -37,3 +37,12 @@ InviZible sends DNS queries to the Tor network. All tcp internet traffic goes th
 
 **Only Tor is running (Route All traffic through Tor OFF):**
 InviZible sends DNS queries to the Tor network. All tcp internet traffic goes through Tor. You can add sites, applications to use them without Tor: _MENU -> Fast Settings -> Exclude WebSites, Applications._ You have access to onion sites from any browser. All other internet traffic is blocked.
+
+**Only Purple I2P is running:**
+You have access to i2p sites only through socks or http proxy.
+
+**Tor and Purple I2P are running (Route All traffic through Tor OFF):**
+InviZible sends DNS queries to the Tor network. All tcp internet traffic goes through Tor. You have access to onion sites from any browser. You have access to i2p sites only through socks or http proxy. All other internet traffic is blocked.
+
+**Tor and Purple I2P are running (Route All traffic through Tor ON):**
+InviZible sends DNS queries to the Tor network. All tcp internet traffic goes through Tor. You can add sites, applications to use them without Tor: _MENU -> Fast Settings -> Exclude WebSites, Applications._ You have access to onion sites from any browser. You have access to i2p sites only through socks or http proxy. All other internet traffic is blocked.
