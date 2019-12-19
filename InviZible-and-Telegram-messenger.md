@@ -7,6 +7,7 @@
 * Configure Telegram to use Tor and Purple I2P proxies:
 
 Tor Proxy: 127.0.0.1:9050
+
 I2P Proxies: 127.0.0.1:1080, 127.0.0.1:4480, 127.0.0.1:4481
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-Telegram/Screenshot_invizible_telegram_2.png)
