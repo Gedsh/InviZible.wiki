@@ -45,7 +45,7 @@ There is no ads on all connected devices, you have access to onion and i2p sites
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Hotspot/Screenshot_hotspot_6.png)
 
-* For a USB tethering please connect the device to the PC and enable USB tethering in the device Settings.
+* For a USB tethering, please connect the device to the PC and enable USB tethering in the device Settings.
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Hotspot/Screenshot_hotspot_7.png)
 
