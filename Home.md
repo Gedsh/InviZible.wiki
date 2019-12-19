@@ -35,4 +35,6 @@ With InviZible default settings and a rooted device, you can achieve:
 * **Start Tor** to hide your IP address, encrypt whole device internet traffic, get access to blocked resources, get access to onion sites
 * **Start I2P** to get access to i2p sites
 
+With InviZible default settings and a non-rooted device you can achieve the same result, but this requires additional applications. Follow the link for more details: [Proxy mode](https://github.com/Gedsh/InviZible/wiki/Proxy-mode-(no-root-required)).
+
 _This product is produced independently from the Tor®, DNSCrypt, Purple I2P software and carries no guarantee from The Above Projects about quality, suitability or anything else._
