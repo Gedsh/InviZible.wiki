@@ -1,4 +1,4 @@
-### You can use InviZible and Firefox browser to use Purple I2P without root.
+### You can configure the Firefox browser to use Purple I2P without root.
 
 * Start Purple I2P and wait at least 10 minutes:
 
