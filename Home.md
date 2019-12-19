@@ -12,6 +12,8 @@ InviZible can be used to block ads, malicious sites, and prevent your tracking. 
 
 InviZible application is very flexible and can be used by everyone with the default setting. This is usually enough to protect your basic privacy and security. But if you want ultimate protection - no problem. You can configure many useful options to protect yourself better and smarter.
 
+InviZible is compatible with [AfWall+](https://github.com/ukanth/afwall) firewall.
+
 ## Requirements
 
 * Android 4.4.2 or a higher version
