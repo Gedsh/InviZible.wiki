@@ -11,6 +11,12 @@
 
 * Configure NetGuard settings to redirect DNS queris to DNSCrypt:
 
+_MENU -> Settings -> Advanced options -> Filter Traffic_ Enable 
+
+_Port forwarding_ -> _Protocol:_ UDP, _Source Port_: 53, _Destination Address_: 127.0.0.1, _Destinatiom Port_: 5354, _Destination app_: nobody 
+
+_Port forwarding_ -> _Protocol:_ TCP, _Source Port_: 53, _Destination Address_: 127.0.0.1, _Destinatiom Port_: 5354, _Destination app_: nobody 
+
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-NetGuard/Screenshot_invizible_netguard_4.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-NetGuard/Screenshot_invizible_netguard_5.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-NetGuard/Screenshot_invizible_netguard_6.png)
@@ -20,6 +26,8 @@
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-NetGuard/Screenshot_invizible_netguard_10.png)
 
 * Configure NetGuard settings to redirect TCP internet traffic to Tor:
+
+_Use SOCKS5 proxy_ enable, _SOCKS5 address_: 127.0.0.1, _SOCKS5 port_: 9050
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-NetGuard/Screenshot_invizible_netguard_11.png)
 
