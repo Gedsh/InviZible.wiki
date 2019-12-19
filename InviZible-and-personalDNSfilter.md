@@ -6,6 +6,9 @@
 
 * Configure pDNSf to use DNSCrypt:
 
+Press Edit and add following:
+127.0.0.1::5354::UDP
+
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-pDNSf/Screenshot_invizible_pdnsf_2.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-pDNSf/Screenshot_invizible_pdnsf_3.png)
 
