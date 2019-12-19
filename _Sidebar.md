@@ -12,3 +12,4 @@
     * [InviZible - I2P and Firefox browser](https://github.com/Gedsh/InviZible/wiki/InviZible-I2P-and-Firefox-browser)
     * [InviZible and Telegram messenger](https://github.com/Gedsh/InviZible/wiki/InviZible-and-Telegram-messenger)
 * [Configuration](https://github.com/Gedsh/InviZible/wiki/Configuration)
+  * [Run Modules With Root option](https://github.com/Gedsh/InviZible/wiki/Run-Modules-With-Root-option)
