@@ -1,4 +1,4 @@
-### You can use InviZible and personalDNSfilter - DNS filter proxy, to use DNSCrypt without root.
+### You can can configure the personalDNSfilter - DNS filter proxy, to use DNSCrypt without root.
 
 * Start DNSCrypt:
 
