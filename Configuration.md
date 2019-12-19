@@ -1,0 +1,1 @@
+You can use Invizible with default setting for basic device protection. But there are many useful options to achieve the result that you expected. This section describes advanced options.
