@@ -6,6 +6,12 @@
 
 * Configure Firefox to use Purple I2P:
 
+In the search bar, type _about:config_ and accept the risk to continue
+
+Type _proxy_ in the search field
+
+Enter: _network.proxy.socks_: 127.0.0.1, _network.proxy.socks_port_: 4447, _network.proxy.socks_remote_dns_: true, _network.proxy.type_: 1
+
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-I2P-Firefox/Screenshot_invizible_i2p_firefox_2.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-Tor-Firefox/Screenshot_invizible_tor_firefox_3.png)
 
