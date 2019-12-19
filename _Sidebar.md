@@ -10,3 +10,4 @@
     * [InviZible - Tor and Firefox browser](https://github.com/Gedsh/InviZible/wiki/InviZible---Tor-and-Firefox-browser)
     * [InviZible - I2P and Firefox browser](https://github.com/Gedsh/InviZible/wiki/InviZible-I2P-and-Firefox-browser)
     * [InviZible and Telegram messenger](https://github.com/Gedsh/InviZible/wiki/InviZible-and-Telegram-messenger)
+* [Configuration](https://github.com/Gedsh/InviZible/wiki/Configuration)
