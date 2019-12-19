@@ -1,4 +1,4 @@
-### You can use InviZible and Firefox browser to use Tor without root.
+### You can can configure the Firefox browser to use Tor without root.
 
 * Start Tor:
 
