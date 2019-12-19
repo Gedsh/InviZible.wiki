@@ -13,3 +13,4 @@
     * [InviZible and Telegram messenger](https://github.com/Gedsh/InviZible/wiki/InviZible-and-Telegram-messenger)
 * [Configuration](https://github.com/Gedsh/InviZible/wiki/Configuration)
   * [Run Modules With Root option](https://github.com/Gedsh/InviZible/wiki/Run-Modules-With-Root-option)
+  * [Portable Hotspot](https://github.com/Gedsh/InviZible/wiki/Portable-hotspot)
