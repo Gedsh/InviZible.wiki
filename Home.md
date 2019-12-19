@@ -27,4 +27,12 @@ InviZible application is very flexible and can be used by everyone with the defa
 * Allow to complete the installation
 * InviZible is ready to use
 
+## First Start
+
+With the default InviZible settings, you can achieve:
+
+* **Start DNSCrypt** to encrypt DNS queries, block ads and prevent DNS tracking
+* **Start Tor** to hide your IP address, encrypt whole device internet traffic, get access to blocked resources, get access to onion sites
+* **Start I2P** to get access to i2p sites
+
 _This product is produced independently from the Tor®, DNSCrypt, Purple I2P software and carries no guarantee from The Above Projects about quality, suitability or anything else._
