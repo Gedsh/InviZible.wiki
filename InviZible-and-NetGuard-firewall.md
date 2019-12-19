@@ -1,4 +1,4 @@
-### You can use InviZible and NetGuard firewall to use DNSCrypt and Tor without root.
+### You can run InviZible and NetGuard firewall to use DNSCrypt and Tor without root.
 
 * Start DNSCrypt and Tor:
 
