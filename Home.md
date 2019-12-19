@@ -29,7 +29,7 @@ InviZible application is very flexible and can be used by everyone with the defa
 
 ## First Start
 
-With the default InviZible settings, you can achieve:
+With InviZible default settings and a rooted device, you can achieve:
 
 * **Start DNSCrypt** to encrypt DNS queries, block ads and prevent DNS tracking
 * **Start Tor** to hide your IP address, encrypt whole device internet traffic, get access to blocked resources, get access to onion sites
