@@ -1,4 +1,4 @@
-### You can use InviZible and Telegram messenger to use Tor and I2P proxies without root.
+### You can configure the Telegram messenger to use Tor and I2P proxies without root.
 
 * Start Tor, Purple I2P and wait at least 10 minutes:
 
