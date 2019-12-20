@@ -1,7 +1,13 @@
 "Run Modules with Root" option is disabled by default. What does it mean?
 
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Run%20Modules%20With%20Root/Screenshot_run_modules_with_root_1.png)
+
 DNSCrypt, Tor and Purple I2P in fact are completely separate applications which InviZible uses as modules. There are two ways to start them on Android rooted device.
 
 The first way is to run modules with root privileges. Modules are running with UID 0. Usually android never kills applications with UID 0. Thus, a notification is not required to prevent modules are being killed by the android system. You can activate "Run Modules with Root" option if don't like the notification.
 
-Second way is run modules with common privileges for android applications. This is only method that can be used with non-rooted device. Special android service is required for this purpose. Notification is used to prevent the service is being killed by the android. But this is preferred mode because it is allow to block UID 0 access to the internet in most devices with AFWall+. But with blocked UID 0 you have to start InviZible modules AFTER AfWall+. This is necessary to allow UID 0 access to DNS, otherwise DNS queries will not work for the entire device.
+Second way is run modules with common privileges for android applications. This is only method that can be used with non-rooted device. Special android service is required for this purpose. Notification is used to prevent the service is being killed by the android. But this is preferred mode because it is allow to block UID 0 access to the internet in most devices with AFWall+.
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Run%20Modules%20With%20Root/Screenshot_run_modules_with_root_2.png)
+
+With UID 0 blocked, you should start InviZible modules AFTER AfWall+ has applied its rules. This is necessary to allow UID 0 access to DNS, otherwise DNS queries will not work for the entire device.
