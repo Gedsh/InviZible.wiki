@@ -5,7 +5,7 @@
   * [First Start](https://github.com/Gedsh/InviZible/wiki#first-start)
 * [Operation Modes](https://github.com/Gedsh/InviZible/wiki/Operation-Modes)
   * [Root mode](https://github.com/Gedsh/InviZible/wiki/Root-mode)
-  * [VPN mode](https://github.com/Gedsh/InviZible/wiki/VPN-mode)
+  * [VPN mode](https://github.com/Gedsh/InviZible/wiki/VPN-mode-(no-root-required))
   * [Proxy mode (no root required)](https://github.com/Gedsh/InviZible/wiki/Proxy-mode-(no-root-required))
     * [InviZible and NetGuard firewall](https://github.com/Gedsh/InviZible/wiki/InviZible-and-NetGuard-firewall)
     * [InviZible and personalDNSfilter](https://github.com/Gedsh/InviZible/wiki/InviZible-and-personalDNSfilter)
