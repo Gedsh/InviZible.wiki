@@ -16,6 +16,8 @@ InviZible application is very flexible and can be used by everyone with the defa
 
 InviZible is compatible with the [AfWall+](https://github.com/ukanth/afwall) firewall.
 
+InviZible blocks **ipv6** due to some security issues with this protocol and the InviZible app.
+
 ## Requirements
 
 * Android 4.4.2 or a higher version
