@@ -19,7 +19,7 @@ If you want access to onion sites, please configure the following:
 
 Type _onion_ in the search field
 
-Enter: _network.dns.blockDotOnion_: false, _network.http_referer.hideOnionSource_: true
+Enter: _network.dns.blockDotOnion_: false, _network.http.referer.hideOnionSource_: true
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-Tor-Firefox/Screenshot_invizible_tor_firefox_4.png)
 
