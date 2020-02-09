@@ -10,7 +10,7 @@ There is a way to use InviZible basic functions without root in combination with
 
 It is possible to use InviZible main features with non rooted device.
 
-InviZible can be used to block ads, malicious sites, and prevent your tracking. Also, you can get access to all blocked Internet resources, Dark Net (onion sites) and Invisible Internet (i2p sites). InviZible helps keep your freedom.
+InviZible can be used to prevent your tracking. Also, you can get access to all blocked Internet resources, Dark Net (onion sites) and Invisible Internet (i2p sites). InviZible helps to keep your freedom.
 
 InviZible application is very flexible and can be used by everyone with the default setting. This is usually enough to protect your basic privacy and security. But if you want ultimate protection - no problem. You can configure many useful options to protect yourself better and smarter.
 
@@ -37,7 +37,7 @@ InviZible blocks **ipv6** due to some security issues with this protocol and the
 
 With InviZible default settings, you can achieve:
 
-* **Start DNSCrypt** to encrypt DNS queries, block ads and prevent DNS tracking
+* **Start DNSCrypt** to encrypt DNS queries and prevent DNS tracking
 * **Start Tor** to hide your IP address, encrypt whole device internet traffic, get access to blocked resources, get access to onion sites
 * **Start I2P** to get access to i2p sites
 
