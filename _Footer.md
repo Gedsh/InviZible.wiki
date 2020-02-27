@@ -2,4 +2,4 @@
 
 ## [Download the latest beta version](https://github.com/Gedsh/InviZible/releases/latest)
 
-## Still waiting for the F-Droid build.
+## [IzzyOnDroid F-Droid Repository](https://apt.izzysoft.de/fdroid/index/apk/pan.alexander.tordnscrypt)
