@@ -1,18 +1,14 @@
 You can add a custom DNSCrypt or DNS-over-HTTPS server.
 
-I will use [dnswarden](https://github.com/bhanupratapys/dnswarden) as an example.
+I will use [AdGuard](https://github.com/AdguardTeam/AdGuardDNS) as an example.
 
-* Please follow the [link](https://github.com/bhanupratapys/dnswarden) and tap "View all README.md"
+* Please follow the [link](https://github.com/AdguardTeam/AdGuardDNS) and tap "View all README.md"
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Add%20DNSCrypt%20server/Screenshot_add_dnscrypt_server_1.png)
 
-* Select the appropriate server. Use ipv4 servers every time with InviZible.
+* Select the appropriate server and copy sdns.
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Add%20DNSCrypt%20server/Screenshot_add_dnscrypt_server_2.png)
-
-* Copy sdns.
-
-![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Add%20DNSCrypt%20server/Screenshot_add_dnscrypt_server_3.png)
 
 * Launch InviZible and enter the MENU.
 
