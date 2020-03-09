@@ -13,6 +13,10 @@
 
 _MENU -> Settings -> Advanced options -> Filter Traffic_ Enable 
 
+_VPN DNS:_ 9.9.9.9
+
+_VPN DNS:_ 149.112.112.112
+
 _Port forwarding_ -> _Protocol:_ UDP, _Source Port_: 53, _Destination Address_: 127.0.0.1, _Destinatiom Port_: 5354, _Destination app_: nobody 
 
 _Port forwarding_ -> _Protocol:_ TCP, _Source Port_: 53, _Destination Address_: 127.0.0.1, _Destinatiom Port_: 5354, _Destination app_: nobody 
