@@ -26,7 +26,7 @@ Start Tor:
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_8.png)
 
-Waiting until Tor shows “Tor Running”.
+Wait for Tor to display "Tor Running".
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_9.png)
 
