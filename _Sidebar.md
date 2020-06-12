@@ -6,6 +6,7 @@
   * [Prevent InviZible from being killed by Android](https://github.com/Gedsh/InviZible/wiki#prevent-invizible-from-being-killed-by-android)
   * [Android TV set-top box](https://github.com/Gedsh/InviZible/wiki#android-tv-set-top-box)
   * [Advanced modules settings](https://github.com/Gedsh/InviZible/wiki#advanced-modules-settings)
+* [Quick Guide in Pictures](https://github.com/Gedsh/InviZible/wiki/Quick-Guide-in-Pictures-(VPN-mode,-Root-mode))
 * [Operation Modes](https://github.com/Gedsh/InviZible/wiki/Operation-Modes)
   * [Root mode](https://github.com/Gedsh/InviZible/wiki/Root-mode)
   * [VPN mode (no root required)](https://github.com/Gedsh/InviZible/wiki/VPN-mode-(no-root-required))
