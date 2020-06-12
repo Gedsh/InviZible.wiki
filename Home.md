@@ -43,21 +43,32 @@ With InviZible default settings, you can achieve:
 
 ## Prevent InviZible from being killed by Android
 
-On some devices, you can open InviZible and see the message “Looks like DNSCrypt (Tor, I2P) was killed by android system. Your internet connection was restored. Check device Settings!“
+On some devices, you can open InviZible and see the message _**“Looks like DNSCrypt (Tor, I2P) was killed by android system. Your internet connection was restored. Check device Settings!“**_
 
 This problem may occur on some devices because certain phones don’t allow InviZible Pro to continue running in the background or use data while it is running in the background. There may also be issues with the power saving settings. This guide shows how to resolve this issue.
 
-* Open the InviZible Pro app and navigate to the recent applications menu. Generally, you do this on an Android phone by tapping the button to the right of the Android home button.
-* Once the active application viewer is open, tap the three vertical dots in the upper right corner.
-* Tap the Lock option so that the InviZible Pro app is locked.
+* Open the InviZible Pro app and navigate to the _**recent applications menu**_. Generally, you do this on an Android phone by tapping the button to the right of the Android home button.
+* Once the active application viewer is open, tap the _**three vertical dots**_ in the upper right corner.
+* Tap the _**Lock**_ option so that the InviZible Pro app is locked.
 * If there are no three vertical dots, tap the InviZible Pro application and hold it for 2 seconds.
-* Tap the Lock icon so that it is locked.
+* Tap the _**Lock**_ icon so that it is locked.
 * Locking the app means that it will continue running in the background.
-* Once the InviZible Pro app is locked, navigate on your device to Settings -> Apps -> InviZible Pro -> Data usage / Mobile data
-* Tap “Allow background data usage” so that it is enabled.
+* Once the InviZible Pro app is locked, navigate on your device to _**Settings -> Apps -> InviZible Pro -> Data usage / Mobile data**_
+* Tap _**“Allow background data usage”**_ so that it is enabled.
 
 Also you should exclude InviZible Pro from android battery optimization. Otherwise android can kill DNSCrypt, Tor or I2P at any time.
 
-On special systems, like MIUI, required some additional steps, to exclude InviZible Pro from battery optimization (e.g. Safety -> Battery -> Power Saving -> Select InviZible Pro -> No Background Restrictions. Safety -> Allow auto start and Long Press The Home Button -> Open the Recent App -> Then Swipe InviZible Pro downward and click sign lock in memory).
+On special systems, like MIUI, required some additional steps, to exclude InviZible Pro from battery optimization (e.g. _**Safety -> Battery -> Power Saving -> Select InviZible Pro -> No Background Restrictions**_. _**Safety -> Allow auto start**_ and _**Long Press The Home Button -> Open the Recent App -> Then Swipe InviZible Pro downward and click sign lock in memory**_).
+
+## Android TV set-top box
+
+InviZible Pro was specially designed for convenient control both using the touchscreen on the phone and the remote control on the Android TV set-top box.
+
+## Advanced modules settings
+
+The application has advanced modules settings. You can read more about them on the corresponding projects pages:
+**DNSCrypt**: https://github.com/DNSCrypt/dnscrypt-proxy/wiki
+**Tor**: https://2019.www.torproject.org/docs/tor-manual.html.en
+**Purple I2P**: https://i2pd.readthedocs.io/en/latest/user-guide/configuration/
 
 _This product is produced independently from the Tor®, DNSCrypt, Purple I2P software and carries no guarantee from The Above Projects about quality, suitability or anything else._
