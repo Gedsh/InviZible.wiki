@@ -58,7 +58,7 @@ This problem may occur on some devices because certain phones don’t allow Invi
 
 Also you should exclude InviZible Pro from android battery optimization. Otherwise android can kill DNSCrypt, Tor or I2P at any time.
 
-On special systems, like MIUI, required some additional steps, to exclude InviZible Pro from battery optimization (e.g. _**Safety -> Battery -> Power Saving -> Select InviZible Pro -> No Background Restrictions**_. _**Safety -> Allow auto start**_ and _**Long Press The Home Button -> Open the Recent App -> Then Swipe InviZible Pro downward and click sign lock in memory**_).
+On special systems, like MIUI, required some additional steps, to exclude InviZible Pro from battery optimization (e.g. _**Safety -> Battery -> Power Saving -> Select InviZible Pro -> No Background Restrictions**_. _**Safety -> Allow auto start**_ and _**Long Press The Home Button -> Open the Recent App -> Then Swipe InviZible Pro downward and click icon Lock**_).
 
 ## Android TV set-top box
 
