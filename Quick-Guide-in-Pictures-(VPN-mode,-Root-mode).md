@@ -3,7 +3,7 @@
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_1.png)
 
 You can choose different servers with different capabilities. For example, some servers block "adult sites".
-AD-Filtering - phishing and malware protection, ad blocking.
+_**AD-Filtering**_ - phishing and malware protection, ad blocking.
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_2.png)
 
