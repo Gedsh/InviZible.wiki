@@ -42,3 +42,5 @@ It should wait a while until I2P connects to the I2P P2P network, and get access
 ## To start everything after a reboot, activate these switches:
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_11.png)
+
+That's the whole setup. Nothing complicated. Anyone who needs deeper tuning will find everything they need in the corresponding menu items.
