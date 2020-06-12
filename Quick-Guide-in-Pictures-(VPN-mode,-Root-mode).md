@@ -16,7 +16,7 @@ AD-Filtering - phishing and malware protection, ad blocking.
 Also you can enable [Anonimize Relays](https://github.com/DNSCrypt/dnscrypt-proxy/wiki/Anonymized-DNS) to use DNSCrypt servers anonymously.
 
 ## By default, if Tor is running, everything opens through it.
-If you need to open only some sites or applications through Tor, turn off “All Internet through Tor” and add the necessary sites (only Root mode) or applications:
+If you need to open only some sites or applications through Tor, turn off _**“All Internet through Tor”**_ and add the necessary sites (only Root mode) or applications:
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_2.png)
 
