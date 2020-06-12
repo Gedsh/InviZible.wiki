@@ -26,17 +26,18 @@ Start Tor:
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_8.png)
 
-Wait for Tor to display "Tor Running".
+Wait for Tor to display _"Tor Running"_.
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_9.png)
 
-Now we have Tor + DNS Crypt running, DNS queries are protected and selected sites are opened using Tor. Blocks bypassed. All other sites open directly, and no lags. You can also visit Dark Net, onion sites from any browser.
+Now we have Tor + DNSCrypt running, DNS queries are protected and selected sites are opened using Tor. Blocks bypassed. 
+All other sites open directly, and there are no delays. You can also visit Dark Net onion sites from any browser.
 
 ## If you need access to the Invizible Internet, these are I2P sites, just click:
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_10.png)
 
-It should wait some time until I2P connects to I2P P2P network, and get access to the I2P sites and services from any browser.
+It should wait a while until I2P connects to the I2P P2P network, and get access to the I2P sites and services from any browser.
 
 ## To start everything after a reboot, activate these switches:
 
