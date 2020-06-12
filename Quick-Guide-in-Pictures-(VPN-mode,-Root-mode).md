@@ -3,14 +3,11 @@
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_1.png)
 
 You can choose different servers with different capabilities. For example, some servers block "adult sites".
-_**AD-Filtering**_ - phishing and malware protection, ad blocking.
+_AD-Filtering_ - phishing and malware protection, ad blocking.
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_2.png)
-
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_3.png)
-
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_4.png)
-
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_5.png)
 
 Also you can enable [Anonimize Relays](https://github.com/DNSCrypt/dnscrypt-proxy/wiki/Anonymized-DNS) to use DNSCrypt servers anonymously.
@@ -19,11 +16,8 @@ Also you can enable [Anonimize Relays](https://github.com/DNSCrypt/dnscrypt-prox
 If you need to open only some sites or applications through Tor, turn off _**“All Internet through Tor”**_ and add the necessary sites (only Root mode) or applications:
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_2.png)
-
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_3.png)
-
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_6.png)
-
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_7.png)
 
 Do not add too many sites. Only necessary. Preferably no more than a dozen or two. The reason is the limitation of the android.
