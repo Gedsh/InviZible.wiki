@@ -69,7 +69,9 @@ InviZible Pro was specially designed for convenient control both using the touch
 The application has advanced modules settings. You can read more about them on the corresponding projects pages:
 
 **DNSCrypt**: https://github.com/DNSCrypt/dnscrypt-proxy/wiki
+
 **Tor**: https://2019.www.torproject.org/docs/tor-manual.html.en
+
 **Purple I2P**: https://i2pd.readthedocs.io/en/latest/user-guide/configuration/
 
 _This product is produced independently from the Tor®, DNSCrypt, Purple I2P software and carries no guarantee from The Above Projects about quality, suitability or anything else._
