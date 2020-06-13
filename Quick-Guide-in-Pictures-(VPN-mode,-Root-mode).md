@@ -3,7 +3,7 @@
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_1.png)
 
 You can choose different servers with different capabilities. For example, some servers block "adult sites".
-_AD-Filtering_ - phishing and malware protection, ad blocking (not available for Google Play version).
+_AD-Filtering_ - phishing and malware protection, ad blocking*.
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_2.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_3.png)
@@ -45,3 +45,5 @@ It should wait a while until I2P connects to the I2P P2P network, and get access
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_11.png)
 
 That's the whole setup. Nothing complicated. Anyone who needs deeper tuning will find everything they need in the corresponding menu items.
+
+*Ad blocking not available for Google Play version
