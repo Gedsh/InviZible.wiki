@@ -1,4 +1,4 @@
-If you have a root access, you want to distribute Internet, and you want to hide the fact of distribution from the ISP, you can use the Fix TTL. [WikipediA](https://en.wikipedia.org/wiki/Time_to_live)
+If you have a root access, you want to distribute Internet, and you want to hide the fact of distribution from the ISP, you can use the Fix TTL. [WikipediA TTL](https://en.wikipedia.org/wiki/Time_to_live)
 
 ## Turn on Root Mode:
 
