@@ -46,4 +46,4 @@ It should wait a while until I2P connects to the I2P P2P network, and get access
 
 That's the whole setup. Nothing complicated. Anyone who needs deeper tuning will find everything they need in the corresponding menu items.
 
-*Ad blocking not available for Google Play version
+*Ad blocking not available for Google Play version.
