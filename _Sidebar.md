@@ -21,3 +21,4 @@
   * [Portable Hotspot](https://github.com/Gedsh/InviZible/wiki/Portable-hotspot)
   * [Fix TTL (tethered device data leakage inspection)](https://github.com/Gedsh/InviZible/wiki/Fix-TTL-(tethered-device-data-leakage-inspection))
   * [Add custom DNSCrypt server](https://github.com/Gedsh/InviZible/wiki/Add-custom-DNSCrypt-server)
+  * [Tor bridges](https://github.com/Gedsh/InviZible/wiki/Tor-Bridges)
