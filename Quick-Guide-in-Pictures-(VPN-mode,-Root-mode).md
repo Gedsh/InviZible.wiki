@@ -14,7 +14,7 @@ Also you can enable [Anonimize Relays](https://github.com/DNSCrypt/dnscrypt-prox
 
 ## By default, if Tor is running, everything opens through it.
 
-This is the best choice for privacy. But If you need to open only some sites or applications through Tor, turn off _**“Route All traffic through Tor”**_ and add the necessary sites (only Root mode) or applications:
+This is the best choice for privacy. But if you need to open only some sites or applications through Tor, turn off _**“Route All traffic through Tor”**_ and add the necessary sites (only Root mode) or applications:
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_2.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_3.png)
