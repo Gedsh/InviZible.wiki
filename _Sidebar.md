@@ -20,3 +20,4 @@
   * [Run Modules With Root option](https://github.com/Gedsh/InviZible/wiki/Run-Modules-With-Root-option)
   * [Portable Hotspot](https://github.com/Gedsh/InviZible/wiki/Portable-hotspot)
   * [Add custom DNSCrypt server](https://github.com/Gedsh/InviZible/wiki/Add-custom-DNSCrypt-server)
+  * [Fix TTL (tethered device data leaks inspection)](https://github.com/Gedsh/InviZible/wiki/Fix-TTL-(tethered-device-data-leaks-inspection))
