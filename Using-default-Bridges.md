@@ -9,3 +9,35 @@ To use bridges, you have two options. InviZible Pro provides some bridges by def
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_1.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_2.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_3.png)
+
+## Select "Use Bridges Default List"
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_1.png)
+
+## You can enable all of them to use with Tor
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_2.png)
+
+## Obfs4 bridges are the most commonly used bridges type. But depending on your location, ISP or network you may select the other types.
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_3.png)
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_4.png)
+
+## Meek_lite bridge should be used in situations when obfs4 bridges do not work or for [requesting new obfs4 bridges](https://github.com/Gedsh/InviZible/wiki/Requesting-new-bridges).
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_5.png)
+
+## Snowflake bridge is a new and progressive technology to circumvent censorship. But it can be unstable.
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_6.png)
+
+You can change STUN sever for the snowflake bridge if the default server is blocked. One of the alternative server is _stun.ekiga.net_
+
+Open MENU -> Tor Settings -> STUN server for SnowFlake Bridges
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_7.png)
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_8.png)
+
+If you use InviZible Pro in Root Mode with DNSCrypt and Tor running, make sure that "*stun" line is disabled in DNSCrypt blacklist. Otherwise snowflake bridge won't work.
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_9.png)
