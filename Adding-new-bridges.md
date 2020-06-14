@@ -37,10 +37,8 @@ In any case you should get bridges like this:
 
 ## You can see the new bridges in the section "Use Bridges Own List"
 
-![]
-(https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Adding%20new%20bridges/Screenshot_add_bridges_5.png)
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Adding%20new%20bridges/Screenshot_add_bridges_5.png)
 
 ## You can now activate them for use with Tor
 
-![]
-(https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Adding%20new%20bridges/Screenshot_add_bridges_6.png)
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Adding%20new%20bridges/Screenshot_add_bridges_6.png)
