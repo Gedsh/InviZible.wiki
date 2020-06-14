@@ -1,4 +1,4 @@
-You can use InviZible Pro to request new bridges from the Tor database.
+## You can use InviZible Pro to request new bridges from the Tor database.
 
 If Tor is running and connected to the Tor network, all requests are made through Tor. Thus, you can request new bridges in countries where the Tor website is blocked.
 
