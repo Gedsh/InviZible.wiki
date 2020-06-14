@@ -32,7 +32,7 @@ Sometimes it makes sense to connect to the Tor network using the meek_lite bridg
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_8.png)
 
-## You can see еру new bridges in the section "Use Bridges Own List"
+## You can see the new bridges in the section "Use Bridges Own List"
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_9.png)
 
