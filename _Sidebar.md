@@ -23,3 +23,4 @@
   * [Add custom DNSCrypt server](https://github.com/Gedsh/InviZible/wiki/Add-custom-DNSCrypt-server)
   * [Tor bridges](https://github.com/Gedsh/InviZible/wiki/Tor-Bridges)
     * [Requesting new bridges](https://github.com/Gedsh/InviZible/wiki/Requesting-new-bridges)
+    * [Adding new bridges](https://github.com/Gedsh/InviZible/wiki/Adding-new-bridges)
