@@ -5,3 +5,37 @@ If Tor is running and connected to the Tor network, all requests are made throug
 You can connect to Tor network with a default bridges and make a request for the new bridges. It is mandatory, because default Tor bridges can be blocked at any time.
 
 Sometimes it makes sense to connect to Tor network using meek_lite bridge, and request obfs4 bridges. Usually better to use obfs4 bridges, because meek_lite bridge is slow.
+
+## Open MENU -> Fast Settings -> Bridges
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_1.png)
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_2.png)
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_3.png)
+
+## Press button Request New Bridges
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_4.png)
+
+## Select the type of pluggable transport you want to use
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_5.png)
+
+## Wait until you see the captcha
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_6.png)
+
+## Complete the captcha
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_7.png)
+
+## When you receive new bridges press Save button
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_8.png)
+
+## You can see new bridges in the section "Use Bridges Own List"
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_9.png)
+
+## Now you can activate them to use with Tor
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_10.png)
