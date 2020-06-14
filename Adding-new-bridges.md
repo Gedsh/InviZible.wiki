@@ -6,7 +6,7 @@ You can:
 * send an email to [bridges@torproject.org](mailto:bridges@torproject.org) from a Gmail, or Riseup email address with "get transport obfs4" by itself in the body of the email;
 * use other sources such as Telegram channels, etc.
 
-In any case you should get bridges like this:
+In any case, you should get bridges like these:
 
     Here are your bridges:
 
