@@ -4,7 +4,7 @@ You can:
 * use InviZible Pro to [request new bridges](https://github.com/Gedsh/InviZible/wiki/Requesting-new-bridges) from the Tor database;
 * visit [https://bridges.torproject.org/](https://bridges.torproject.org/bridges?transport=obfs4) and follow the instructions;
 * send an email to [bridges@torproject.org](mailto:bridges@torproject.org) from a Gmail, or Riseup email address with "get transport obfs4" by itself in the body of the email;
-* use other sources like Telegram channels, etc.
+* use other sources such as Telegram channels, etc.
 
 In any case you should get bridges like this:
 
