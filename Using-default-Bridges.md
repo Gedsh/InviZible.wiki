@@ -42,4 +42,4 @@ If you use InviZible Pro in Root Mode with DNSCrypt and Tor running, make sure t
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_9.png)
 
-## Once you connected to the Tor network using Default Bridges it is recommended to [request new ones](https://github.com/Gedsh/InviZible/wiki/Requesting-new-bridges)!
+## Once you connected to the Tor network using Default Bridges it is recommended to [request new ones!](https://github.com/Gedsh/InviZible/wiki/Requesting-new-bridges)
