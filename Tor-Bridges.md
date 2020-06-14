@@ -1,8 +1,8 @@
-## Ordinary Tor scheme
+## Ordinary Tor connection
 
 ![Ordinary Tor scheme](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Tor-scheme.png)
 
-## Tor with Bridge scheme
+## Tor with Bridge connection
 
 ![Tor with bridge scheme](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Tor-with-bridge-scheme.png)
 
