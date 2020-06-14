@@ -13,8 +13,30 @@ In any case you should get bridges like this:
     
 Once you've received bridges, you can continue the configuration steps outlined below.
 
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Adding%20new%20bridges/Screenshot_add_bridges_1.png)
+
+## Copy bridges to the clipboard
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Adding%20new%20bridges/Screenshot_add_bridges_2.png)
+
 ## Open MENU -> Fast Settings -> Bridges
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_1.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_2.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_3.png)
+
+## Press button Add Bridges
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Adding%20new%20bridges/Screenshot_add_bridges_3.png)
+
+## Press OK
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Adding%20new%20bridges/Screenshot_add_bridges_4.png)
+
+## You can see the new bridges in the section "Use Bridges Own List"
+
+(https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Adding%20new%20bridges/Screenshot_add_bridges_5.png)
+
+## You can now activate them for use with Tor
+
+(https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Adding%20new%20bridges/Screenshot_add_bridges_6.png)
