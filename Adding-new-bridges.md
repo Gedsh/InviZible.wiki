@@ -8,9 +8,8 @@ In any case you should get bridges like this:
 
     Here are your bridges:
 
-      obfs4 60.16.182.53:9001 cc8ca10a63aae8176a52ca5129ce816d011523f5
-      obfs4 87.237.118.139:444 0ed110497858f784dfd32d448dc8c0b93fee20ca
-      obfs4 60.63.97.221:443 daa5e435819275f88d695cb7fce73ed986878cf3
+      obfs4 176.250.244.87:2487 2563C0683242FDA2A620821B35BA00182A11CE67 cert=xelYkjVTY45G72AJqSZENWOpJQvt09/qtB0y92ipK2LChMWHClfYGpIzjJqR4JTh32iwAA iat-mode=0
+      obfs4 59.167.129.32:8011 2888A5454854B4749137C6AC1DF4A83FA8437689 cert=nuzMHDHn5pogBp59CknCjdaoIxSJKpJkQEubJTX1vbwllMG8uNuAV23D6102LQ8C3gXnDQ iat-mode=0
     
 Once you've received bridges, you can copy them and continue the configuration steps outlined below.
 
