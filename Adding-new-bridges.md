@@ -17,7 +17,7 @@ In any case, you should get bridges like these:
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Adding%20new%20bridges/Screenshot_add_bridges_1.png)
 
-## Copy bridges to the clipboard
+## Copy bridges to clipboard
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Adding%20new%20bridges/Screenshot_add_bridges_2.png)
 
