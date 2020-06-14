@@ -13,5 +13,8 @@ In any case you should get bridges like this:
     
 Once you've received bridges, you can continue the configuration steps outlined below.
 
+## Open MENU -> Fast Settings -> Bridges
 
-
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_1.png)
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_2.png)
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Requesting%20new%20bridges/Screenshot_request_bridges_3.png)
