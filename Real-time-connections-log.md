@@ -4,5 +4,4 @@ Unfortunately, it is impossible to find out which application is requesting the 
 
 But what exactly this log shows?
 
-
-
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Real%20time%20connections%20Log/Real-time%20connections%20log.png)
