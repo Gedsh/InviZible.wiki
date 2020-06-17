@@ -24,8 +24,8 @@ Snowflake sends your traffic through WebRTC, a peer-to-peer protocol with built-
 
 The most commonly used bridges are obfs4.
 
-[Using default Bridges](https://github.com/Gedsh/InviZible/wiki/Using-default-Bridges)
+### [Using default Bridges](https://github.com/Gedsh/InviZible/wiki/Using-default-Bridges)
 
-[Adding new bridges](https://github.com/Gedsh/InviZible/wiki/Adding-new-bridges)
+### [Adding new bridges](https://github.com/Gedsh/InviZible/wiki/Adding-new-bridges)
 
-[Requesting new bridges](https://github.com/Gedsh/InviZible/wiki/Requesting-new-bridges)
+### [Requesting new bridges](https://github.com/Gedsh/InviZible/wiki/Requesting-new-bridges)
