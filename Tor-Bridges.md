@@ -23,3 +23,9 @@ Meek transports make it look like you are browsing a major web site instead of u
 Snowflake sends your traffic through WebRTC, a peer-to-peer protocol with built-in NAT punching.
 
 The most commonly used bridges are obfs4.
+
+[Using default Bridges](https://github.com/Gedsh/InviZible/wiki/Using-default-Bridges)
+
+[Adding new bridges](https://github.com/Gedsh/InviZible/wiki/Adding-new-bridges)
+
+[Requesting new bridges](https://github.com/Gedsh/InviZible/wiki/Requesting-new-bridges)
