@@ -1,5 +1,9 @@
 ### You can configure the NetGuard firewall to use DNSCrypt and Tor without root.
 
+* Enable proxy mode
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-NetGuard/Screenshot_invizible_netguard_14.png)
+
 * Start DNSCrypt and Tor:
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-NetGuard/Screenshot_invizible_netguard_1.png)
