@@ -4,6 +4,10 @@
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-Telegram/Screenshot_invizible_telegram_1.png)
 
+* Open _**MENU -> I2P Settings**_ and enable _**HTTP outproxy**_
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Using%20I2P%20outproxy/Screenshot_I2P_outproxy_1.png)
+
 * Configure Telegram to use Tor and Purple I2P proxies:
 
 Tor Proxy: 127.0.0.1:9050
