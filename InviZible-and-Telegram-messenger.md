@@ -12,7 +12,7 @@
 
 Tor Proxy: 127.0.0.1:9050
 
-I2P Proxies: 127.0.0.1:4444
+I2P Proxy: 127.0.0.1:4444
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-Telegram/Screenshot_invizible_telegram_2.png)
 
