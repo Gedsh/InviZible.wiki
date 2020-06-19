@@ -1,4 +1,4 @@
-You must use secure browsers with InviZible Pro. Otherwise, the result may not be very good. One of them is [Fennec](https://f-droid.org/en/packages/org.mozilla.fennec_fdroid/)
+You must use secure browsers with InviZible Pro. Otherwise, the result may not be very good. One of them is [Fennec](https://f-droid.org/en/packages/org.mozilla.fennec_fdroid/).
 
 It is better to disable WebRTC in Fennec. It can leak your IP even if you use Tor or VPN.
 
