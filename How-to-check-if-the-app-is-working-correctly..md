@@ -1,6 +1,6 @@
 You should use secure browsers for using with InviZible Pro. Otherwise the result may be not so good. One of them is [Fennec](https://f-droid.org/en/packages/org.mozilla.fennec_fdroid/)
 
-You should open private tab in your browser for each test.Otherwise the results may be incorrect.
+You should open private tab in your browser for each test. Otherwise the results may be incorrect.
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/How%20to%20check/Screenshot_how_to_check_2.png)
 
