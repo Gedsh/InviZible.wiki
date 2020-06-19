@@ -6,7 +6,12 @@ You can use I2P to visit regular sites.
 
 ## You should use applications with Proxy option, such us Firefox.
 
+_**network.proxy.http -> 127.0.0.1**_; _**network.proxy.http_port -> 4444**_
+
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Using%20I2P%20outproxy/Screenshot_I2P_outproxy_2.png)
+
+_**network.proxy.ssl -> 127.0.0.1**_; _**network.proxy.ssl_port -> 4444**_;
+_**network.proxy.type -> 1_;
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Using%20I2P%20outproxy/Screenshot_I2P_outproxy_3.png)
 
