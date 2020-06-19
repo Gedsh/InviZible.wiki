@@ -16,4 +16,4 @@ I2P Proxy: 127.0.0.1:4444
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-Telegram/Screenshot_invizible_telegram_2.png)
 
-Purple I2P proxies are used from this project: [I2P Telegram](https://0xcc.re/russia-shame-on-you-censorship-is-lame)
+Thanks to the volunteers for the availability of using I2P outproxy!
