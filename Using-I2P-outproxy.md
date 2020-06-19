@@ -1,6 +1,6 @@
 You can use I2P to visit regular sites.
 
-## Open MENU -> I2P Settings and enable I2P outproxy
+## Open MENU -> I2P Settings and enable HTTP outproxy
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Using%20I2P%20outproxy/Screenshot_I2P_outproxy_1.png)
 
