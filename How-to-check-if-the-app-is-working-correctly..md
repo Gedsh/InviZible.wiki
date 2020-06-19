@@ -16,7 +16,7 @@ Follow the link and you will see your IP address, ISP name, and the DNS addresse
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/How%20to%20check/Screenshot_how_to_check_3.png)
 
-Open InviZible Pro, check all three checkboxes and press the START button. Wait until you see the InviZible DNSCrypt, Tor, and I2P modules working.
+Open InviZible Pro, check all three checkboxes and press the START button. Wait until you see the InviZible's DNSCrypt, Tor, and I2P modules Running.
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/How%20to%20check/Screenshot_how_to_check_4.png)
 
