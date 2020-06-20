@@ -34,3 +34,9 @@ InviZible sends DNS queries to the Tor network. All tcp internet traffic goes th
 
 **Tor and Purple I2P are running (Route All traffic through Tor ON):**
 InviZible sends DNS queries to the Tor network. All tcp internet traffic goes through Tor. You can add sites, applications to use them without Tor: _MENU -> Fast Settings -> Exclude WebSites, Applications._ You have access to onion sites from any browser. You have access to i2p sites only through socks or http proxy. All other internet traffic is blocked.
+
+* [Run Modules With Root option](https://github.com/Gedsh/InviZible/wiki/Run-Modules-With-Root-option)
+
+* [Portable Hotspot](https://github.com/Gedsh/InviZible/wiki/Portable-hotspot)
+
+* [Fix TTL (tethered device data leakage inspection)](https://github.com/Gedsh/InviZible/wiki/Fix-TTL-(tethered-device-data-leakage-inspection))
