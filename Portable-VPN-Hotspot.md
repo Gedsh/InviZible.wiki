@@ -20,7 +20,7 @@ You can use your device's settings instead.
 
 # Set up your WiFi network to use a proxy.
 
-Proxy hostname: 10.1.10.1; Proxy port 8118.
+_**Proxy hostname: 10.1.10.1; Proxy port: 8118.**_
 
 Tethered device now uses Tor connection of the device with hotspot.
 
