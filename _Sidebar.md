@@ -15,6 +15,7 @@
     * [Portable Hotspot](https://github.com/Gedsh/InviZible/wiki/Portable-hotspot)
     * [Fix TTL (tethered device data leakage inspection)](https://github.com/Gedsh/InviZible/wiki/Fix-TTL-(tethered-device-data-leakage-inspection))
   * [VPN mode (no root required)](https://github.com/Gedsh/InviZible/wiki/VPN-mode-(no-root-required))
+    * [Portable VPN Hotspot](https://github.com/Gedsh/InviZible/wiki/Portable-VPN-Hotspot)
   * [Proxy mode (no root required)](https://github.com/Gedsh/InviZible/wiki/Proxy-mode-(no-root-required))
     * [InviZible and NetGuard firewall](https://github.com/Gedsh/InviZible/wiki/InviZible-and-NetGuard-firewall)
     * [InviZible and personalDNSfilter](https://github.com/Gedsh/InviZible/wiki/InviZible-and-personalDNSfilter)
