@@ -22,8 +22,6 @@ You can use your device's settings instead.
 
 _**Proxy hostname: 10.1.10.1; Proxy port: 8118.**_
 
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/VPN%20Hotspot/Screenshot_VPN_HOTSPOT_4.png)
+
 Tethered device now uses Tor connection of the device with hotspot.
-
-
-
-
