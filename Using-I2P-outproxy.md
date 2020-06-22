@@ -8,6 +8,8 @@ You can use I2P to visit regular sites.
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Using%20I2P%20outproxy/Screenshot_I2P_outproxy_1.png)
 
+Make sure you are using http://4uhjrmilirueyiaps7qshnyhbamyxusyjcbiy6lwh7oq5wyqisbq.b32.i2p:8888 outproxy address.
+
 ## You should use applications with Proxy option, such us Firefox.
 
 _**network.proxy.http -> 127.0.0.1**_; _**network.proxy.http_port -> 4444**_
