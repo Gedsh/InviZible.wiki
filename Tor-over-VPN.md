@@ -35,4 +35,10 @@ One of them is [ShadowSocks VPN](https://f-droid.org/packages/com.gitlab.mahc9ke
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Tor%20over%20VPN/Screenshot-tor-over-vpn5.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Tor%20over%20VPN/Screenshot-tor-over-vpn6.png)
 
-You can also activate _Use proxy for DNSCrypt_ and/or _Use proxy for Purple I2P_ for DNSCrypt over Tor and I2P over Tor, respectively. But these schemes can be unstable and provide little benefit.
+You can also activate _Use proxy for DNSCrypt_ and/or _Use proxy for Purple I2P_ for _DNSCrypt over Tor_ and _I2P over Tor_ respectively. But these schemes may be unstable and provide little benefit.
+
+**All applications and sites that have been added to _Fast Settings -> Exclude Applications; Exclude WebSites_ will use proxy and therefore ShadowSocks! So you can use Tor, DNSCrypt, Purple I2P and Shadowsocks together!**
+
+You can flexibly configure which application uses Tor, which uses ShadowSocks, and which uses only DNSCrypt DNS and connects directly to the Internet!
+
+##  Benefits of using Tor over VPN
