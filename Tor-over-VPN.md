@@ -1,5 +1,7 @@
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Tor%20over%20VPN/Tor-over-VPN_scheme.png)
 
+## For InviZible in VPN mode only!
+
 InviZible and its modules (Tor, DNSCrypt, Purple I2P) can be used with VPN in various combinations. One of them is Tor over VPN.
 
 In this case, Internet traffic goes first through the VPN and then through the Tor network to the destination site.
