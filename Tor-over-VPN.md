@@ -20,17 +20,17 @@ One of them is [ShadowSocks VPN](https://f-droid.org/packages/com.gitlab.mahc9ke
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Tor%20over%20VPN/Screenshot-tor-over-vpn4.png)
 
-## Configure InviZible to use ShadowЫocks proxy
+## Configure InviZible to use ShadowSocks proxy
 
-**_MENU -> Common Settings -> Use socks5 proxy -> Proxy server: 127.0.0.1; Proxy port:1080_**
+* **_MENU -> Common Settings -> Use socks5 proxy -> Proxy server: 127.0.0.1; Proxy port:1080_**
 
-**All apps you have selected as excluded will not use Tor and Proxy!**
+* **All apps you have selected as excluded will not use Tor and Proxy!**
 
-**Use _Exclude Applications_ to exclude at least _ShadowSocks VPN_, otherwise it won't work!**
+* **Use _Exclude Applications_ to exclude at least _ShadowSocks VPN_, otherwise it won't work!**
 
-**Check _Use proxy for Tor_ for _Tor over VPN_  scheme**
+* **Check _Use proxy for Tor_ for _Tor over VPN_  scheme**
 
-**Press _Save and enable_**
+* **Press _Save and enable_**
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Tor%20over%20VPN/Screenshot-tor-over-vpn5.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Tor%20over%20VPN/Screenshot-tor-over-vpn6.png)
@@ -42,3 +42,8 @@ You can also activate _Use proxy for DNSCrypt_ and/or _Use proxy for Purple I2P_
 You can flexibly configure which application uses Tor, which uses ShadowSocks, and which uses only DNSCrypt DNS and connects directly to the Internet!
 
 ##  Benefits of using Tor over VPN
+* The ISP will never know that you are using Tor. It's even better than using Tor bridges.
+* You can use Tor in countries where Tor doesn't even work with bridges, but a VPN can work.
+* You can use almost all untrusted VPNs because a VPN can only see your IP address and Tor encrypted traffic, but not the sites you visit.
+* The Tor entry node (or Tor bridge) will never see your real IP address, because it can only see the IP address of the VPN server.
+* You can additionally use Tor bridges with Tor over VPN to improve your privacy and anonymity.
