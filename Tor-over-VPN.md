@@ -26,9 +26,9 @@ One of them is [ShadowSocks VPN](https://f-droid.org/packages/com.gitlab.mahc9ke
 
 * **All apps you have selected as excluded will not use Tor and Proxy!**
 
-* **Use _Exclude Applications_ to exclude at least _ShadowSocks VPN_, otherwise it won't work!**
+* **Use _Exclude Applications_ to exclude at least _ShadowSocks VPN_, otherwise, it won't work!**
 
-* **Check _Use proxy for Tor_ for _Tor over VPN_  scheme**
+* **Check _Use proxy for Tor_ for _"Tor over VPN"_  scheme**
 
 * **Press _Save and enable_**
 
@@ -37,7 +37,7 @@ One of them is [ShadowSocks VPN](https://f-droid.org/packages/com.gitlab.mahc9ke
 
 You can also activate _Use proxy for DNSCrypt_ and/or _Use proxy for Purple I2P_ for _DNSCrypt over Tor_ and _I2P over Tor_ respectively. But these schemes may be unstable and provide little benefit.
 
-**All applications and sites that have been added to _Fast Settings -> Exclude Applications; Exclude WebSites_ will use proxy and therefore ShadowSocks! So you can use Tor, DNSCrypt, Purple I2P and Shadowsocks together!**
+**All applications and sites that have been added to _Fast Settings -> Exclude Applications; Exclude WebSites_ will use proxy and therefore ShadowSocks! So you can use Tor, DNSCrypt, Purple I2P, and Shadowsocks together!**
 
 You can flexibly configure which application uses Tor, which uses ShadowSocks, and which uses only DNSCrypt DNS and connects directly to the Internet!
 
@@ -45,7 +45,7 @@ You can flexibly configure which application uses Tor, which uses ShadowSocks, a
 * The ISP will never know that you are using Tor. It's even better than using Tor bridges.
 * You can use Tor in countries where Tor doesn't even work with bridges, but a VPN can work.
 * You can use almost all untrusted VPNs because a VPN can only see your IP address and Tor encrypted traffic, but not the sites you visit.
-* The Tor entry node (or Tor bridge) will never see your real IP address, because it can only see the IP address of the VPN server.
+* The Tor entry node (or Tor bridge) will never see your real IP address because it can only see the IP address of the VPN server.
 * You can additionally use Tor bridges with Tor over VPN to improve your privacy and anonymity.
 
 ### You can read what the Tor developers think of Tor over VPN [You -> VPN/SSH -> Tor](https://trac.torproject.org/projects/tor/wiki/doc/TorPlusVPN#You-VPNSSH-Tor)
