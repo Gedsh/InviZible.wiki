@@ -12,7 +12,7 @@ One of them is [ShadowSocks VPN](https://f-droid.org/packages/com.gitlab.mahc9ke
 
 ## Configure VPN to only act as a proxy
 
-**_MENU -> Profiles -> Service mode -> Proxy only; SOCKS5 proxy port -> 1080_**
+**_MENU -> Settings -> Service mode -> Proxy only; SOCKS5 proxy port -> 1080_**
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Tor%20over%20VPN/Screenshot-tor-over-vpn1.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Tor%20over%20VPN/Screenshot-tor-over-vpn2.png)
