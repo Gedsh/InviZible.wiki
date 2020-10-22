@@ -2,7 +2,7 @@
 
 ## For InviZible in VPN mode only!
 
-InviZible can be used alongside with VPN. In such a case you can flexible select what apps and sites are using Tor, what apps and sites are using VPN, and what apps performs direct connection to the Internet.
+InviZible can be used alongside with VPN. In this case, you have the flexibility to choose which apps and sites use Tor, which apps and sites use a VPN, and which apps connect directly to the Internet.
 
 For this scheme, you should use a VPN with the option to disable "VPN" and only use a proxy.
 
@@ -34,12 +34,12 @@ One of them is [ShadowSocks VPN](https://f-droid.org/packages/com.gitlab.mahc9ke
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Tor%20over%20VPN/Screenshot-tor-over-vpn5.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible%20with%20VPN/Screenshot-InviZible-with-vpn1.png)
 
-**Now you can start required modules of the InviZible.**
+**Now you can start the required InviZible modules.**
 
-If you started Purple I2P all applications can access I2P sites.
-If you started Tor all applications can access Tor onion sites.
+If you have started Purple I2P, all applications can access I2P sites.
+If you have started Tor, all applications can access the Tor onion sites.
 
-**You can select which sites and applications should use or bypass Tor:**
+**You can choose which sites and applications should use or bypass Tor:**
 
 ![](https://github.com/Gedsh/InviZible/raw/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_6.png)
 
@@ -47,23 +47,23 @@ Browserleaks.com passes through Tor:
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible%20with%20VPN/Screenshot-InviZible-with-vpn2.png)
 
-**Those applications and sites that are not using Tor start using VPN!**
+**Apps and sites that don't use Tor are starting to use VPN!**
 
 Browserleaks.com passes through VPN:
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible%20with%20VPN/Screenshot-InviZible-with-vpn3.png)
 
-**Also you can select applications that are passes no through Tor no through VPN:**
+**You can also select applications that passes no through Tor no through VPN:**
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible%20with%20VPN/Screenshot-InviZible-with-vpn6.png)
 
-Browserleaks.com passes to Internet directly:
+Browserleaks.com passes directly to the Internet::
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible%20with%20VPN/Screenshot-InviZible-with-vpn4.png)
 
-**Regardless above mentioned setting, all applications protected by DNSCrypt.**
+**Regardless of the above settings, all applications are protected by DNSCrypt if it is running.**
 
-You can see on the above screenshots that browserleaks uses everytime DNSCrypt DNS.
+In the screenshots above, you can see that browserleaks.com detects DNSCrypt DNS every time.
 
 
 
