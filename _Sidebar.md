@@ -31,5 +31,5 @@
     * [InviZible - I2P and Firefox browser](https://github.com/Gedsh/InviZible/wiki/InviZible-I2P-and-Firefox-browser)
     * [InviZible and Telegram messenger](https://github.com/Gedsh/InviZible/wiki/InviZible-and-Telegram-messenger)
 * Using with third party VPNs
-    * [Tor over VPN](https://github.com/Gedsh/InviZible/wiki/Tor-over-VPN)
     * [InviZible alongside with VPN](https://github.com/Gedsh/InviZible/wiki/Using-InviZible-alongside-with-VPN)
+    * [Tor over VPN](https://github.com/Gedsh/InviZible/wiki/Tor-over-VPN)
