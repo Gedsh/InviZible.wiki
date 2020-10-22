@@ -53,7 +53,7 @@ Browserleaks.com passes through VPN:
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible%20with%20VPN/Screenshot-InviZible-with-vpn3.png)
 
-**You can also select applications that passes no through Tor no through VPN:**
+**You can also select applications that pass no through Tor no through VPN:**
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible%20with%20VPN/Screenshot-InviZible-with-vpn6.png)
 
