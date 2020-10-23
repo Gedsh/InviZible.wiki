@@ -27,7 +27,7 @@ One of them is **[Psiphon](https://www.psiphon3.com)**
 * Internet traffic that passes through Tor is encrypted with a VPN. No one Tor server knows which sites you are visiting.
 * You can additionally use Tor bridges with VPN over Tor to improve your privacy and anonymity.
 
-## Disadvantages of using a VPN over Tor:
+## Disadvantages of using VPN over Tor:
 * The VPN service can see your unencrypted traffic, so the VPN needs to be truly trustfull. Otherwise, you will lose the privacy and anonymity that Tor provides. Also untrusted VPNs can perform MITM attacks.
 * The Tor exit node is constantly connected to the same VPN server. This will make it easier to de-anonymize you.
 * It is not easy to use other InviZible modules (DNSCrypt, Purple I2P) in proxy mode.
