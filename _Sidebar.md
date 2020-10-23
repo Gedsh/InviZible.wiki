@@ -33,3 +33,4 @@
 * Using with third party VPNs
     * [InviZible alongside with VPN](https://github.com/Gedsh/InviZible/wiki/Using-InviZible-alongside-with-VPN)
     * [Tor over VPN](https://github.com/Gedsh/InviZible/wiki/Tor-over-VPN)
+    * [VPN over Tor (Proxy mode)](https://github.com/Gedsh/InviZible/wiki/VPN-over-Tor-(Proxy-mode))
