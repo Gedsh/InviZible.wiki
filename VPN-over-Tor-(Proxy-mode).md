@@ -25,7 +25,7 @@ One of them is **[Psiphon](https://www.psiphon3.com)**
 ##  Benefits of using VPN over Tor:
 * The sites you visit will never know that you are using Tor, so you will not see the annoying recaptcha or that you have a suspicious IP address and the site is blocking it.
 * Internet traffic that passes through Tor is encrypted with a VPN. No one Tor server knows which sites you are visiting.
-* You can additionally use Tor bridges with Tor over VPN to improve your privacy and anonymity.
+* You can additionally use Tor bridges with VPN over Tor to improve your privacy and anonymity.
 
 ## Disadvantages of using a VPN over Tor:
 * The VPN service can see your unencrypted traffic, so the VPN needs to be truly trustfull. Otherwise, you will lose the privacy and anonymity that Tor provides. Also untrusted VPNs can perform MITM attacks.
