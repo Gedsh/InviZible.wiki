@@ -18,6 +18,8 @@ I am using [ShadowSocks VPN](https://f-droid.org/packages/com.gitlab.mahc9kez.sh
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/VPN%20over%20Tor/Root%20mode/Screenshot-vpn-over-tor-root2.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/VPN%20over%20Tor/Root%20mode/Screenshot-vpn-over-tor-root3.png)
 
+**Or you can use Tor socks5 (9050) or http (8118) proxy if VPN can use proxy**
+
 ## Start InviZible with required modules:
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/VPN%20over%20Tor/Root%20mode/Screenshot-vpn-over-tor-root4.png)
