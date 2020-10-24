@@ -36,7 +36,7 @@ I am using [ShadowSocks VPN](https://f-droid.org/packages/com.gitlab.mahc9kez.sh
 
 If you have started DNSCrypt, all applications will be protected by DNSCrypt. If you have started Purple I2P, all applications can access I2P sites. All other apps are using VPN over Tor.
 
-In the screenshot below, you can see that browserleaks.com is passing through the VPN over Tor and is still using DNS DNSCrypt.
+In the screenshot below, you can see that browserleaks.com is passing through the VPN over Tor and is still using DNSCrypt DNS.
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/VPN%20over%20Tor/Root%20mode/Screenshot-vpn-over-tor-root9.png)
 
