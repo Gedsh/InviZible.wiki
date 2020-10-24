@@ -24,6 +24,8 @@ One of them is **[Psiphon](https://www.psiphon3.com)**
 
 ## Exclude InviZible in _VPN settings_:
 
+**_Options -> VPN settings -> Don't tunnel selected apps -> Select apps_**
+
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/VPN%20over%20Tor/Proxy%20mode/Screenshot-vpn-over-tor-proxy5.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/VPN%20over%20Tor/Proxy%20mode/Screenshot-vpn-over-tor-proxy6.png)
 
