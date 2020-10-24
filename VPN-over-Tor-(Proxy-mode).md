@@ -22,6 +22,11 @@ One of them is **[Psiphon](https://www.psiphon3.com)**
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/VPN%20over%20Tor/Proxy%20mode/Screenshot-vpn-over-tor-proxy3.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/VPN%20over%20Tor/Proxy%20mode/Screenshot-vpn-over-tor-proxy4.png)
 
+## Exclude InviZible in _VPN settings_:
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/VPN%20over%20Tor/Proxy%20mode/Screenshot-vpn-over-tor-proxy5.png)
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/VPN%20over%20Tor/Proxy%20mode/Screenshot-vpn-over-tor-proxy6.png)
+
 ##  Benefits of using VPN over Tor:
 * The sites you visit will never know that you are using Tor, so you will not see the annoying ReCaptcha or that you have a suspicious IP address and the site is blocking it.
 * Internet traffic that passes through Tor is encrypted with a VPN. No one Tor server knows which sites you are visiting.
