@@ -11,3 +11,5 @@ Second way is run modules with common privileges for android applications. This 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Run%20Modules%20With%20Root/Screenshot_run_modules_with_root_2.png)
 
 With UID 0 blocked, you should start InviZible modules AFTER AfWall+ has applied its rules. This is necessary to allow UID 0 access to DNS, otherwise DNS queries will not work for the entire device.
+
+Do not enable Run modules with Root if you do not know exactly why you need it! Enabling this option usually provides no benefit other than notification absence. However, the modules remain in an unmanaged state, which can cause internet connection problems! Also, when this option is enabled, many other InviZible Pro features do not work.
