@@ -8,6 +8,7 @@
   * [Advanced modules settings](https://github.com/Gedsh/InviZible/wiki#advanced-modules-settings)
 * [Quick Guide in Pictures](https://github.com/Gedsh/InviZible/wiki/Quick-Guide-in-Pictures-(VPN-mode,-Root-mode))
 * [How to check if the app is working correctly](https://github.com/Gedsh/InviZible/wiki/How-to-check-if-the-app-is-working-correctly.)
+* [Firewall](https://github.com/Gedsh/InviZible/wiki/Firewall)
 * [Real time connections log](https://github.com/Gedsh/InviZible/wiki/Real-time-connections-log)
 * [Operation Modes](https://github.com/Gedsh/InviZible/wiki/Operation-Modes)
   * [Root mode](https://github.com/Gedsh/InviZible/wiki/Root-mode)
