@@ -21,3 +21,5 @@ In most cases, you should allow Internet access for DNS (UID 1051). In some case
 Some system applications can use each other's internet connection. Also, most user applications use the system Download Manager to download files. Therefore, when some application stops working with the firewall enabled, check if the connection is allowed not only for the selected application, but also for the required system applications. Feel free to experiment.
 
 Green means the application is allowed to connect to the Internet, white means it is blocked.
+
+The firewall only works when DNSCrypt and/or Tor are running.
