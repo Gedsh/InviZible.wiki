@@ -60,7 +60,7 @@ Also you should exclude InviZible Pro from android battery optimization. Otherwi
 
 On special systems, like MIUI, required some additional steps, to exclude InviZible Pro from battery optimization (e.g. _**Safety -> Battery -> Power Saving -> Select InviZible Pro -> No Background Restrictions**_. _**Safety -> Allow auto start**_ and _**Long Press The Home Button -> Open the Recent App -> Then Swipe InviZible Pro downward and click icon Lock**_).
 
-There is a good source where you can find how to disable battery optimization for InviZible: [dontkillmyapp.com](https://dontkillmyapp.com/)
+There is a good source where you can find how to disable battery optimization for Android apps: [dontkillmyapp.com](https://dontkillmyapp.com/)
 
 ## Android TV set-top box
 
