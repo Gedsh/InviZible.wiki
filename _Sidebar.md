@@ -26,6 +26,7 @@
     * [Adding new Bridges](https://github.com/Gedsh/InviZible/wiki/Adding-new-bridges)
     * [Requesting new Bridges](https://github.com/Gedsh/InviZible/wiki/Requesting-new-bridges)
   * [Add custom DNSCrypt server](https://github.com/Gedsh/InviZible/wiki/Add-custom-DNSCrypt-server)
+  * [DNSCrypt bootstrap resolvers](https://github.com/Gedsh/InviZible/wiki/DNSCrypt-bootstrap_resolvers)
   * [Using I2P outproxy](https://github.com/Gedsh/InviZible/wiki/Using-I2P-outproxy)
 * [Using with third party applications](https://github.com/Gedsh/InviZible/wiki/Using-with-third-party-applications)
     * [InviZible - Tor and Firefox browser](https://github.com/Gedsh/InviZible/wiki/InviZible---Tor-and-Firefox-browser)
