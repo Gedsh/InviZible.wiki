@@ -1,3 +1,5 @@
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Bootstrap%20resolvers/bootstrap-resolvers.png)
+
 _**According to DNSCrypt WiKi https://github.com/DNSCrypt/dnscrypt-proxy/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml:**_
 
 These are normal, non-encrypted DNS resolvers, that will be only used for one-shot queries when retrieving the initial resolvers list and if the system DNS configuration doesn't work.
