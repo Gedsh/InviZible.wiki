@@ -1,6 +1,6 @@
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Ignore%20system%20DNS/ignore-system-dns.png)
 
-_**According to [DNSCrypt WiKi](https://github.com/DNSCrypt/dnscrypt-proxy/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml):**_
+_**According to [DNSCrypt Wiki](https://github.com/DNSCrypt/dnscrypt-proxy/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml):**_
 
 _Always use the bootstrap resolver before the system DNS settings._
 
