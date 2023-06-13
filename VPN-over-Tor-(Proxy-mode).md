@@ -40,3 +40,5 @@ One of them is **[Psiphon](https://www.psiphon3.com)**
 * It is not easy to use other InviZible modules (DNSCrypt, Purple I2P) in proxy mode.
 
 ### You can read what the Tor developers think of VPN over Tor [You -> Tor -> VPN/SSH](https://trac.torproject.org/projects/tor/wiki/doc/TorPlusVPN#You-Tor-VPNSSH)
+
+Some thoughts on using a VPN with Tor [blog.pastly.net](https://blog.pastly.net/posts/2016-11-12-vpn-tor-not-net-gain/)
