@@ -52,4 +52,4 @@ You can flexibly configure which application uses Tor, which uses ShadowSocks, a
 
 ### You can read what the Tor developers think of Tor over VPN [You -> VPN/SSH -> Tor](https://trac.torproject.org/projects/tor/wiki/doc/TorPlusVPN#You-VPNSSH-Tor)
 
-Some thoughts on using a VPN with Tor [blog.pastly.net] (https://blog.pastly.net/posts/2016-11-12-vpn-tor-not-net-gain/)
+Some thoughts on using a VPN with Tor [blog.pastly.net](https://blog.pastly.net/posts/2016-11-12-vpn-tor-not-net-gain/)
