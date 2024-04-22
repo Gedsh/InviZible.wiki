@@ -16,7 +16,7 @@
 
 You can use the InviZible firewall to allow or block Internet connections for applications. You can control Internet access for both user and system applications. But be careful when blocking the internet for system apps. Some of them are critical to the device. 
 
-In most cases, you should allow internet access for Internet connectivity check, DNS (UID 1051), Multicast DNS (UID 1020), DNS Tether (UID 1052), NetworkStack (UID 1073). In some cases, you also need to allow internet access for Kernel, Root (UID 0). Otherwise, the internet will be blocked for the entire device.
+In most cases, you should allow internet access for Internet connectivity check, Internet time servers, DNS (UID 1051), Multicast DNS (UID 1020), DNS Tether (UID 1052), NetworkStack (UID 1073). In some cases, you also need to allow internet access for System (UID 1000), Kernel, Root (UID 0). Otherwise, the internet will be blocked for the entire device.
 
 If you have Google Play Services and want to receive messages from messengers like Telegram or Signal in time, you should also allow internet access for Google Play Services and possibly other Google system apps.
 
