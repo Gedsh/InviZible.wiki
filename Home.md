@@ -4,25 +4,22 @@
 
 InviZible Pro is an open-source android application. It can protect your internet privacy and security with well-known solutions such as [DNSCrypt](https://dnscrypt.info), [Tor](https://www.torproject.org) and [Purple I2P](https://i2pd.website/) which are used as modules. You can use them all together or activate only one or two at once. InviZible app combines its potential in the best way to achieve comfortable and secure use of the internet.
 
-All application features can be used with root access which gives full control over your android device and power for InviZible to protect your information. 
+All InviZible Pro features can be used on any device in local **VPN mode** or **Root mode**. Root access gives you full control over your android device and allows InviZible Pro to protect your data. While the VPN mode allows you to use all modern networking features such as IPv6.
 
-There is a way to use InviZible basic functions without root in combination with those applications that are available to create own local VPN tunnel or use a proxy. Something like [NetGuard](https://github.com/M66B/NetGuard) firewall, [personalDNSfilter](https://github.com/IngoZenz/personaldnsfilter) DNS filter proxy, [Firefox](https://f-droid.org/en/packages/org.mozilla.fennec_fdroid) browser, [Telegram](https://f-droid.org/en/packages/org.telegram.messenger/) messenger. 
+It is possible to use the basic features of InviZible Pro in conjunction with those applications that are able to create their own local VPN tunnel or use a proxy. For example [NetGuard](https://github.com/M66B/NetGuard) firewall, [personalDNSfilter](https://github.com/IngoZenz/personaldnsfilter) DNS filter proxy, [Firefox](https://f-droid.org/en/packages/org.mozilla.fennec_fdroid) browser, [Telegram](https://f-droid.org/en/packages/org.telegram.messenger/) messenger. 
 
-It is possible to use InviZible main features with non rooted device.
-
-InviZible can be used to prevent your tracking. Also, you can get access to all blocked Internet resources, Dark Net (onion sites) and Invisible Internet (i2p sites). InviZible helps to keep your freedom.
+InviZible can be used to prevent your tracking. Also, you can get access to all blocked internet resources, Dark Net (onion sites) and Invisible Internet (i2p sites). InviZible helps to keep your freedom.
 
 InviZible application is very flexible and can be used by everyone with the default setting. This is usually enough to protect your basic privacy and security. But if you want ultimate protection - no problem. You can configure many useful options to protect yourself better and smarter.
 
 InviZible is compatible with the [AfWall+](https://github.com/ukanth/afwall) firewall.
 
-InviZible blocks **ipv6** due to some security issues with this protocol and the InviZible app.
+InviZible blocks IPv6 in Root mode due to Android kernel limitations.
 
 ## Requirements
 
 * Android 4.4.2 or a higher version
 * ARM processor
-* Rooted device for full functionality
 * Busybox recommended if you root user
 
 ## Installation
@@ -38,16 +35,16 @@ InviZible blocks **ipv6** due to some security issues with this protocol and the
 With InviZible default settings, you can achieve:
 
 * **Start DNSCrypt** to encrypt DNS queries and prevent DNS tracking
-* **Start Tor** to hide your IP address, encrypt whole device internet traffic, get access to blocked resources, get access to onion sites
+* **Start Tor** to hide your IP address, encrypt whole device internet traffic, get access to blocked resources, get access to dark net
 * **Start I2P** to get access to i2p sites
 
 ## Prevent InviZible from being killed by Android
 
-On some devices, you can open InviZible and see the message _**“Looks like DNSCrypt (Tor, I2P) was killed by android system. Your internet connection was restored. Check device Settings!“**_
+On some devices, you may launch InviZible and see the message _**“Looks like DNSCrypt (Tor, I2P) was killed by android system. Your internet connection was restored. Check device Settings!“**_
 
 This problem may occur on some devices because certain phones don’t allow InviZible Pro to continue running in the background or use data while it is running in the background. There may also be issues with the power saving settings. This guide shows how to resolve this issue.
 
-* Open the InviZible Pro app and navigate to the _**recent applications menu**_. Generally, you do this on an Android phone by tapping the button to the right of the Android home button.
+* Open the InviZible Pro app and navigate to the _**recent applications menu**_.
 * Once the active application viewer is open, tap the _**three vertical dots**_ in the upper right corner.
 * Tap the _**Lock**_ option so that the InviZible Pro app is locked.
 * If there are no three vertical dots, tap the InviZible Pro application and hold it for 2 seconds.
@@ -58,7 +55,7 @@ This problem may occur on some devices because certain phones don’t allow Invi
 
 Also you should exclude InviZible Pro from android battery optimization. Otherwise android can kill DNSCrypt, Tor or I2P at any time.
 
-On special systems, like MIUI, required some additional steps, to exclude InviZible Pro from battery optimization (e.g. _**Safety -> Battery -> Power Saving -> Select InviZible Pro -> No Background Restrictions**_. _**Safety -> Allow auto start**_ and _**Long Press The Home Button -> Open the Recent App -> Then Swipe InviZible Pro downward and click icon Lock**_).
+On special systems, like MIUI, required some additional steps, to exclude InviZible Pro from battery optimization.
 
 There is a good source where you can find how to disable battery optimization for Android apps: [dontkillmyapp.com](https://dontkillmyapp.com/)
 
@@ -68,7 +65,7 @@ InviZible Pro was specially designed for convenient control both using the touch
 
 ## Advanced modules settings
 
-The application has advanced modules settings. You can read more about them on the corresponding projects pages:
+InviZible Pro provides advanced settings for Tor, DNSCrypt and Purple I2P. You can read more about them on the corresponding projects pages:
 
 **DNSCrypt**: https://github.com/DNSCrypt/dnscrypt-proxy/wiki
 
