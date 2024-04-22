@@ -12,7 +12,6 @@
 * [Firewall](https://github.com/Gedsh/InviZible/wiki/Firewall)
 * [Operation Modes](https://github.com/Gedsh/InviZible/wiki/Operation-Modes)
   * [Root mode](https://github.com/Gedsh/InviZible/wiki/Root-mode)
-    * [Run Modules With Root option](https://github.com/Gedsh/InviZible/wiki/Run-Modules-With-Root-option)
     * [Portable Hotspot](https://github.com/Gedsh/InviZible/wiki/Portable-hotspot)
     * [Fix TTL (tethered device data leakage inspection)](https://github.com/Gedsh/InviZible/wiki/Fix-TTL-(tethered-device-data-leakage-inspection))
   * [VPN mode (no root required)](https://github.com/Gedsh/InviZible/wiki/VPN-mode-(no-root-required))
