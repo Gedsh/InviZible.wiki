@@ -32,7 +32,7 @@ Wait for Tor to display _"Tor Running"_.
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_9.png)
 
 Now we have Tor + DNSCrypt running, DNS queries are protected and selected sites are opened using Tor. Blocks bypassed. 
-All other sites open directly, and there are no delays. You can also visit Dark Net onion sites from any browser.
+All other sites open directly, and there are no latencies. You can also visit Dark Net onion sites from any browser.
 
 ## If you need access to the Invisible Internet, these are I2P sites, just click:
 
