@@ -7,7 +7,7 @@ InviZible can be used with device that has no root access, both in **"VPN mode"*
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Operation%20modes/Screenshot_operation_modes_1.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Operation%20modes/Screenshot_operation_modes_2.png)
 
-**[VPN mode](https://github.com/Gedsh/InviZible/wiki/VPN-mode-(no-root-required))** uses local VPN to redirect internet traffic to InviZible modules such as DNSCrypt, Tor and Purple I2P. For Android 5.0 and above.
+**[VPN mode](https://github.com/Gedsh/InviZible/wiki/VPN-mode-(no-root-required))** uses local VPN to redirect internet traffic to InviZible modules such as DNSCrypt, Tor and Purple I2P. For Android 5.1 and above.
 
 **[Root mode](https://github.com/Gedsh/InviZible/wiki/Root-mode)** uses iptables to redirect internet traffic to InviZible modules. In addition, the use of iptables can prevent unwanted data leaks. With “Root mode” you can use InviZible for entire device or for individual applications, or even for individual IP addresses.
 
