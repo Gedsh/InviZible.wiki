@@ -1,4 +1,6 @@
-You must use secure browsers with InviZible Pro. Otherwise, the result may not be very good. One of them is [Fennec](https://f-droid.org/en/packages/org.mozilla.fennec_fdroid/).
+You must use secure browsers with InviZible Pro. Otherwise, the result may not be very good. One of them is [Fennec](https://f-droid.org/en/packages/org.mozilla.fennec_fdroid/), based on Firefox. Or [Cromite](https://github.com/uazo/cromite), based on Chromium.
+
+Please note, if you are using Chromium based browsers such as Cromite or Brave, you should disable secure DNS in your browser settings! Otherwise, InviZible will not be able to handle DNS, causing the browser to be unable to open websites.
 
 It is better to disable WebRTC in Fennec. It can leak your IP even if you use Tor or VPN.
 
@@ -32,9 +34,11 @@ To check Tor hidden services in Fennec, you should enable "onion" sites in brows
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/How%20to%20check/Screenshot_how_to_check_1.png)
 
-Follow the link [http://wikitjerrta4qgz4.onion/](http://wikitjerrta4qgz4.onion/) to the uncensored hidden wiki.
+Follow the link [http://eweiibe6tdjsdprb4px6rqrzzcsi22m4koia44kc5pcjr7nec2rlxyad.onion](http://eweiibe6tdjsdprb4px6rqrzzcsi22m4koia44kc5pcjr7nec2rlxyad.onion/tpo) to the Tor Project Organisation site on the Dark Web.
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/How%20to%20check/Screenshot_how_to_check_6.png)
+
+If your browser is unable to open this site, make sure Private/Secure DNS is turned OFF in both your Android and browser settings.
 
 You should wait at least 10 minutes after starting I2P to visit Invisible Internet ("i2p" sites).
 
