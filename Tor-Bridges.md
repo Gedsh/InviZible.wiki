@@ -14,7 +14,7 @@ Censors block Tor in two ways: they can block connections to IP addresses of kno
 
 There are several pluggable transports, and it can be hard to know which one to use. If this is your first time, try obfs4: it’s a randomising transport that works for most people. If obfs4 doesn’t work, try webtunnel. If that doesn’t work either, it may mean that the default bridges are blocked, and you should get a [custom bridge](https://github.com/Gedsh/InviZible/wiki/Adding-new-bridges) from the Tor Project database. If a custom bridge doesn’t work, try snowflake, meek_lite or conjure.
 
-**Vanilla** bridges do not use pluggable transport at all, but like other bridges, they use servers that are not publicly listed. You can also use the **Fake SNI** option to improve their censorship resistance.
+**Vanilla** bridges do not use pluggable transport at all, but like other bridges, they use servers that are not publicly listed. This type of bridges uses robust TLS encryption, the same as regular HTTPS websites. You can also use the **Fake SNI** option to improve their censorship resistance.
 
 **Obfs4** is a randomising transport: it adds an extra layer of specialised encryption between you and your bridge, which makes Tor traffic look like random bytes. It also resists active-probing attacks, where the censor detects bridges trying to connect to them. Obfs3 and scramblesuit are essentially similar to obfs4, but can’t resist active-probing attacks, so they are deprecated.
 
