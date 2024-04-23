@@ -1,4 +1,4 @@
-You can use InviZible Pro in VPN mode to create hotspot to distribute the Tor connection over the tethered devices.
+You can use InviZible Pro in VPN mode to create hotspot to share the Tor connection on tethered devices.
 
 # Start Tor (and DNSCrypt, I2P if necessary) and wait for Tor to display "Tor Running".
 
@@ -24,4 +24,4 @@ _**Proxy hostname: 10.1.10.1; Proxy port: 8118.**_
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/VPN%20Hotspot/Screenshot_VPN_HOTSPOT_4.png)
 
-Tethered device now uses Tor connection of the device with hotspot.
+Tethered device now uses the Tor connection of the device with hotspot.
