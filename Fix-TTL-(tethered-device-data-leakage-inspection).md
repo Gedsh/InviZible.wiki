@@ -1,4 +1,4 @@
-If you have a root access, you want to distribute Internet, and you want to hide the fact of distribution from the ISP, you can use the Fix TTL. [WikipediA TTL](https://en.wikipedia.org/wiki/Time_to_live)
+If you have a root access, you want to share internet connection, and you want to hide the fact of sharing from the ISP, you can use the Fix TTL. [WikipediA TTL](https://en.wikipedia.org/wiki/Time_to_live)
 
 ## Turn on Root Mode:
 
@@ -18,7 +18,7 @@ If you have a root access, you want to distribute Internet, and you want to hide
 
 ## Now we can turn on the HOTSPOT or activate USB tethering.
 
-## We can also use this mode to check the connected device for data leakage.
+## We can also use this mode to check the connected device for data leaks.
 
 In the screenshot you see the real-time Internet connection log for my computer, which is connected to the phone via a USB cable.
 
