@@ -1,8 +1,14 @@
-Bridge servers (or "bridges" for short) are Tor servers that aren't listed in the main Tor directory. Since there is no complete public list of them, even if your ISP is filtering connections to all the known Tor servers, they probably won't be able to block all the bridges. If you suspect your access to the Tor network is being blocked, you may want to use bridges.
+Bridge servers (or “bridges” for short) are Tor servers that aren’t listed in the main Tor directory. Since there is no complete public list of them, even if your ISP is filtering connections to all the known Tor servers, they probably won’t be able to block all the bridges. If you suspect your access to the Tor network is being blocked, you may want to use bridges.
 
-The addition of bridges to Tor is a step forward in the blocking resistance race. It is perfectly possible that even if your ISP filters the Internet, you do not require a bridge to use Tor. So you should try to use Tor without bridges first since it might work.
+It is perfectly possible that even if your ISP filters internet, you do not require a bridge to use Tor. So you should try to use Tor without bridges first since it might work.
 
-To use bridges, you have two options. InviZible Pro provides some bridges by default. You can enable these easily. Unfortunately, because these bridges are publically distributed, it is easy for censors to block some of them, so some of them may not work. In this case, you'll need to [get new bridges](https://github.com/Gedsh/InviZible/wiki/Adding-new-bridges).
+InviZible Pro contains several built-in bridges. Obfs4, obfs3 and webtunnel bridges are publicly distributed with the application, and censors can easily block some of them, so some of them may not work. In this case you will have to [get new bridges](https://github.com/Gedsh/InviZible/wiki/Adding-new-bridges) that are not publicly available.
+
+InviZIble Pro also provides default snowflake, meek_lite and conjure bridges. These types of bridges work in a different manner than the above mentioned ones, so you should try them, as it is really hard for censors to block them.
+
+InviZible Pro also provides default vanilla bridges. But this is actually a trick. These bridges are not built-in, but are requested from a special Tor Project database. InviZible is able to connect to it and provide bridges suited exclusively for your ISP and location. These bridges are preferably used with the Fake SNI option.
+
+In any case, it’s better to request new bridges after establishing Tor connection, because the default ones may eventually stop working.
 
 ## Open MENU -> Fast Settings -> Bridges
 
@@ -18,28 +24,24 @@ To use bridges, you have two options. InviZible Pro provides some bridges by def
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_2.png)
 
-## Obfs4 bridges are the most commonly used type of bridges. But depending on your location, ISP or network, you may select the other type.
+## Obfs4 and webtunnel bridges are the most commonly used type of bridges. But depending on your location, ISP or network, you may select the other type.
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_3.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_4.png)
 
-## Meek_lite bridge should be used in situations where the obfs4 bridges are not working or [to request new obfs4 bridges](https://github.com/Gedsh/InviZible/wiki/Requesting-new-bridges).
+## Meek_lite bridge should be used in situations where the obfs4 or webtunnel bridges are not working, or to [request new obfs4 or webtunnel bridges](https://github.com/Gedsh/InviZible/wiki/Requesting-new-bridges), or to get new special default vanilla bridges as mentioned above.
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_5.png)
 
-## Snowflake bridge is a new and progressive technology that circumvents censorship. But it can be unstable.
+## Snowflake bridge is a new and progressive technology for censorship circumvention.
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_6.png)
 
-You can change the STUN server for the snowflake bridge if the default server is blocked. One alternative server is  _**stun.ekiga.net**_
+You can try using the default snowflake bridges with different rendezvous.
 
-Open _**MENU -> Tor Settings -> STUN server for SnowFlake Bridges**_
+Open _**MENU -> Tor Settings -> Select rendezvous**_
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_7.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_8.png)
-
-If you are using InviZible Pro in Root Mode with DNSCrypt and Tor running, make sure that the "*stun" line is disabled in the DNSCrypt blacklist. Otherwise, snowflake bridge will not work.
-
-![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Tor%20bridges/Using%20default%20bridges/Screenshot_using_default_bridges_9.png)
 
 ## Once you connected to the Tor network using Default Bridges it is recommended to [Request New Bridges!](https://github.com/Gedsh/InviZible/wiki/Requesting-new-bridges)
