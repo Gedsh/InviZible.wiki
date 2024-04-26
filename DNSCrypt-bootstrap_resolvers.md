@@ -19,5 +19,3 @@ _**InviZible uses bootstrap resolver as parameter for DNSCrypt netprobe_address:
 Address and port to try initializing a connection to, just to check if the network is up. It can be any address and any port, even if there is nothing answering these on the other side. Just don't use a local address, as the goal is to check for Internet connectivity. On Windows, a datagram with a single, nul byte will be sent, only when the system starts. On other operating systems, the connection will be initialized but nothing will be sent at all.
 
 _**In addition, InviZible uses a bootstrap resolver to detect Internet connectivity to display the connection status in a notification when Tor is not running. So, you should use any real DNS resolver anyway. Otherwise DNSCrypt and InviZible may not work correctly.**_
-
-_**Only one bootstrap resolver is allowed in InviZible.**_
