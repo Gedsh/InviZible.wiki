@@ -45,3 +45,7 @@ I will use [AdGuard](https://github.com/AdguardTeam/AdGuardDNS) as an example.
 * On the DNS tab, you can see that the custom server is working now.
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Add%20DNSCrypt%20server/Screenshot_add_dnscrypt_server_12.png)
+
+You can also calculate the SDNS stamp by yourself there [dnscrypt.info](https://dnscrypt.info/stamps):
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Add%20DNSCrypt%20server/Screenshot_add_dnscrypt_server_13.png)
