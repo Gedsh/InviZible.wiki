@@ -24,3 +24,5 @@ Enter: _network.dns.blockDotOnion_: false, _network.http.referer.hideOnionSource
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-Tor-Firefox/Screenshot_invizible_tor_firefox_4.png)
 
 Once configured, you can use Firefox almost as an equivalent to Tor Browser.
+
+Firefox recently blocked access to the about:config. You should therefore use [Firefox Nightly](https://play.google.com/store/apps/details?id=org.mozilla.fenix&hl=en&gl=US) or [Fennec](https://f-droid.org/ru/packages/org.mozilla.fennec_fdroid/) for this purpose.
