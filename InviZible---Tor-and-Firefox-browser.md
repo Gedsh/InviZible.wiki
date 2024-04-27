@@ -1,4 +1,4 @@
-### You can can configure the Firefox browser to use Tor without root.
+### You can can configure the Firefox browser to use Tor.
 
 * Start Tor:
 
@@ -23,4 +23,4 @@ Enter: _network.dns.blockDotOnion_: false, _network.http.referer.hideOnionSource
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-Tor-Firefox/Screenshot_invizible_tor_firefox_4.png)
 
-Once configured, you can use Firefox almost like an analogue of Tor Browser.
+Once configured, you can use Firefox almost as an equivalent to Tor Browser.
