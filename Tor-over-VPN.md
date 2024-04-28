@@ -4,11 +4,11 @@
 
 InviZible and its modules (Tor, DNSCrypt, Purple I2P) can be used with VPN in various combinations. One of them is Tor over VPN.
 
-In this case, Internet traffic goes first through the VPN and then through the Tor network to the destination site.
+In this case, internet traffic goes first through the VPN and then through the Tor network to the destination site.
 
 For this scheme, you should use a VPN with the option to disable "VPN" and only use a proxy.
 
-One of them is [ShadowSocks VPN](https://f-droid.org/packages/com.gitlab.mahc9kez.shadowsocks.foss/)
+One of them is [ShadowSocks VPN](https://f-droid.org/en/packages/com.github.shadowsocks/)
 
 ## Configure VPN to only act as a proxy
 
@@ -41,7 +41,7 @@ You can also activate _Use proxy for DNSCrypt_ and/or _Use proxy for Purple I2P_
 
 **All applications and sites that have been added to _Fast Settings -> Exclude Applications; Exclude WebSites_ will use proxy only and therefore ShadowSocks! So you can use Tor, DNSCrypt, Purple I2P, and Shadowsocks together!**
 
-You can flexibly configure which application uses Tor, which uses ShadowSocks, and which uses only DNSCrypt DNS and connects directly to the Internet!
+You can flexibly configure which application uses Tor, which uses ShadowSocks, and which uses only DNSCrypt DNS and connects directly to the internet!
 
 ##  Benefits of using Tor over VPN
 * The ISP will never know that you are using Tor. It's even better than using Tor bridges.
