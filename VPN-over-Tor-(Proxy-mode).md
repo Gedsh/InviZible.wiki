@@ -4,7 +4,7 @@
 
 InviZible and its Tor module can be used for VPN over Tor.
 
-In this case, Internet traffic first passes through the Tor network and then through the VPN to its destination.
+In this case, internet traffic first passes through the Tor network and then through the VPN to its destination.
 
 A VPN with a proxy option should be used for this scheme.
 
@@ -39,6 +39,6 @@ One of them is **[Psiphon](https://www.psiphon3.com)**
 * The Tor exit node is constantly connected to the same VPN server. This will make it easier to de-anonymize you.
 * It is not easy to use other InviZible modules (DNSCrypt, Purple I2P) in proxy mode.
 
-### You can read what the Tor developers think of VPN over Tor [You -> Tor -> VPN/SSH](https://trac.torproject.org/projects/tor/wiki/doc/TorPlusVPN#You-Tor-VPNSSH)
+### You can read what the Tor developers think of VPN over Tor [You -> Tor -> VPN/SSH](https://gitlab.torproject.org/legacy/trac/-/wikis/doc/TorPlusVPN#you-tor-vpnssh)
 
 Some thoughts on using a VPN with Tor [blog.pastly.net](https://blog.pastly.net/posts/2016-11-12-vpn-tor-not-net-gain/)
