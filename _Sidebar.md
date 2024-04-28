@@ -32,7 +32,7 @@
     * [InviZible - Tor and Firefox browser](https://github.com/Gedsh/InviZible/wiki/InviZible---Tor-and-Firefox-browser)
     * [InviZible - I2P and Firefox browser](https://github.com/Gedsh/InviZible/wiki/InviZible-I2P-and-Firefox-browser)
     * [InviZible and Telegram messenger](https://github.com/Gedsh/InviZible/wiki/InviZible-and-Telegram-messenger)
-* Using with third party VPNs
+* [Using with third party VPNs](https://github.com/Gedsh/InviZible/wiki/Using-with-third%E2%80%90party-VPNs)
     * [InviZible alongside with VPN](https://github.com/Gedsh/InviZible/wiki/Using-InviZible-alongside-with-VPN)
     * [Tor over VPN](https://github.com/Gedsh/InviZible/wiki/Tor-over-VPN)
     * [VPN over Tor (Proxy mode)](https://github.com/Gedsh/InviZible/wiki/VPN-over-Tor-(Proxy-mode))
