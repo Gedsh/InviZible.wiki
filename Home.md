@@ -59,6 +59,19 @@ On special systems, like MIUI, required some additional steps, to exclude InviZi
 
 There is a good source where you can find how to disable battery optimization for Android apps: [dontkillmyapp.com](https://dontkillmyapp.com/)
 
+## Battery
+
+DNSCrypt itself consumes a bit of battery. Tor consumes more power. I2P has high consumption since it is a P2P app.
+
+If your device shows a high level of consumption with DNSCrypt and/or Tor, this usually means an incorrect calculation due to the foreground service (notification in the status bar). Or foreground service is preventing your device from sleeping. It depends on your rom. Unfortunately, I can not do anything about it.
+
+What features can increase battery consumption:
+
+* if you activated the “Prevent device sleep” option in Common Settings
+* if you imported a huge DNSCrypt blocklist (more than 5MB)
+
+When running Tor with DNSCrypt 24/7, typical battery consumption is up to 8%.
+
 ## Android TV set-top box
 
 InviZible Pro was specially designed for convenient control both using the touchscreen on the phone and the remote control on the Android TV set-top box.
