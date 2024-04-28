@@ -2,11 +2,11 @@
 
 ## For InviZible in VPN mode only!
 
-InviZible can be used alongside with VPN. In this case, you have the flexibility to choose which apps and sites use Tor, which apps and sites use a VPN, and which apps connect directly to the Internet.
+InviZible can be used alongside with VPN. In this case, you have the flexibility to choose which apps and sites use Tor, which apps and sites use a VPN, and which apps connect directly to the internet.
 
 For this scheme, you should use a VPN with the option to disable "VPN" and only use a proxy.
 
-One of them is [ShadowSocks VPN](https://f-droid.org/packages/com.gitlab.mahc9kez.shadowsocks.foss/)
+One of them is [ShadowSocks VPN](https://f-droid.org/en/packages/com.github.shadowsocks/)
 
 ## Configure VPN to only act as a proxy
 
@@ -53,11 +53,11 @@ Browserleaks.com passes through VPN:
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible%20with%20VPN/Screenshot-InviZible-with-vpn3.png)
 
-**You can also select applications that pass no through Tor no through VPN:**
+**You can also choose apps that don’t pass through either Tor or VPN:**
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible%20with%20VPN/Screenshot-InviZible-with-vpn6.png)
 
-Browserleaks.com passes directly to the Internet::
+Browserleaks.com passes directly to the internet:
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible%20with%20VPN/Screenshot-InviZible-with-vpn4.png)
 
