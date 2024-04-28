@@ -4,6 +4,7 @@
   * [Installation](https://github.com/Gedsh/InviZible/wiki#installation)
   * [First Start](https://github.com/Gedsh/InviZible/wiki#first-start)
   * [Prevent InviZible from being killed by Android](https://github.com/Gedsh/InviZible/wiki#prevent-invizible-from-being-killed-by-android)
+  * [Battery](https://github.com/Gedsh/InviZible/wiki#battery)
   * [Android TV set-top box](https://github.com/Gedsh/InviZible/wiki#android-tv-set-top-box)
   * [Advanced modules settings](https://github.com/Gedsh/InviZible/wiki#advanced-modules-settings)
 * [Quick Guide in Pictures](https://github.com/Gedsh/InviZible/wiki/Quick-Guide-in-Pictures-(VPN-mode,-Root-mode))
