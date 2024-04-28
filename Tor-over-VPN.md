@@ -50,6 +50,6 @@ You can flexibly configure which application uses Tor, which uses ShadowSocks, a
 * The Tor entry node (or Tor bridge) will never see your real IP address because it can only see the IP address of the VPN server.
 * You can additionally use Tor bridges with Tor over VPN to improve your privacy and anonymity.
 
-### You can read what the Tor developers think of Tor over VPN [You -> VPN/SSH -> Tor](https://trac.torproject.org/projects/tor/wiki/doc/TorPlusVPN#You-VPNSSH-Tor)
+### You can read what the Tor developers think of Tor over VPN [You -> VPN/SSH -> Tor](https://gitlab.torproject.org/legacy/trac/-/wikis/doc/TorPlusVPN#You-VPNSSH-Tor)
 
 Some thoughts on using a VPN with Tor [blog.pastly.net](https://blog.pastly.net/posts/2016-11-12-vpn-tor-not-net-gain/)
