@@ -4,11 +4,11 @@
 
 InviZible and its Tor module can be used for VPN over Tor.
 
-In this case, Internet traffic first passes through the Tor network and then through the VPN to its destination.
+In this case, internet traffic first passes through the Tor network and then through the VPN to its destination.
 
 This requires any VPN that can bypass apps. In fact, most VPNs have this feature.
 
-I am using [ShadowSocks VPN](https://f-droid.org/packages/com.gitlab.mahc9kez.shadowsocks.foss/) for example.
+I am using [ShadowSocks VPN](https://f-droid.org/en/packages/com.github.shadowsocks/) for example.
 
 ## Configure InviZible to route ShadowSocks traffic to Tor:
 
@@ -51,6 +51,6 @@ In the screenshot below, you can see that browserleaks.com is passing through th
 * The VPN service can see your unencrypted traffic, so the VPN needs to be truly trustworthy. Otherwise, you will lose the privacy and anonymity that Tor provides. Also, untrusted VPNs can perform MITM attacks.
 * The Tor exit node is constantly connected to the same VPN server. This will make it easier to de-anonymize you.
 
-### You can read what the Tor developers think of VPN over Tor [You -> Tor -> VPN/SSH](https://trac.torproject.org/projects/tor/wiki/doc/TorPlusVPN#You-Tor-VPNSSH)
+### You can read what the Tor developers think of VPN over Tor [You -> Tor -> VPN/SSH](https://gitlab.torproject.org/legacy/trac/-/wikis/doc/TorPlusVPN#you-tor-vpnssh)
 
 Some thoughts on using a VPN with Tor [blog.pastly.net](https://blog.pastly.net/posts/2016-11-12-vpn-tor-not-net-gain/)
