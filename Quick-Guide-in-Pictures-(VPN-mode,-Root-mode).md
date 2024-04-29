@@ -14,6 +14,16 @@ Also you can enable [Anonymized Relays](https://github.com/DNSCrypt/dnscrypt-pro
 
 ## By default, if Tor is running, everything opens through it.
 
+However, you can exclude necessary sites and applications from Tor so that they can use a direct connection:
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_12.png)
+
+You can also exclude UDP from Tor. This may be necessary to allow calls in messengers that cannot use the TCP protocol for calls. Be careful, UDP traffic will not pass through Tor, so your call cannot be anonymous!
+
+Finally, you can completely exclude the application from all InviZible Pro services (VPN mode only). Thus, the app will not use Tor, DNSCrypt, I2P and Firewall. Note that this app will be blocked if you have activated Block connections without VPN in your phone settings.
+
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_13.png)
+
 This is the best choice for privacy. But if you need to open only some sites or applications through Tor, turn off _**“Route All traffic through Tor”**_ and add the necessary sites or applications:
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Quick%20guide/Screenshot_quick_guide_2.png)
