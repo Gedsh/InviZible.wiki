@@ -1,0 +1,5 @@
+![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Multi%20user/Screenshot_multi_user_1.png)
+
+InviZible Pro provides the ability to manage applications in both the main profile and the work profile. Therefore, you can install InviZible Pro only in the main profile and manage applications from both profiles. In this case, you do not need to install InviZible Pro in the work profile.
+
+However, this feature definitely only works in Root mode. In VPN mode, it depends on your rom. To test this, make sure you can see the apps in InviZible from the work profile. If they are visible, run the [standard browser test](https://github.com/Gedsh/InviZible/wiki/How-to-check-if-the-app-is-working-correctly.) from the work profile. If the test fails, you should install InviZible in the work profile as well to control its apps.
