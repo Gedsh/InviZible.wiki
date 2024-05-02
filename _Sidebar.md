@@ -25,6 +25,7 @@
     * [Using default Bridges](https://github.com/Gedsh/InviZible/wiki/Using-default-Bridges)
     * [Adding new Bridges](https://github.com/Gedsh/InviZible/wiki/Adding-new-bridges)
     * [Requesting new Bridges](https://github.com/Gedsh/InviZible/wiki/Requesting-new-bridges)
+  * [Spoof SNI](https://github.com/Gedsh/InviZible/wiki/Spoof-SNI)
   * [Multi-user support](https://github.com/Gedsh/InviZible/wiki/Multi%E2%80%90user-support)
   * [Add custom DNSCrypt server](https://github.com/Gedsh/InviZible/wiki/Add-custom-DNSCrypt-server)
   * [DNSCrypt bootstrap resolver](https://github.com/Gedsh/InviZible/wiki/DNSCrypt-bootstrap_resolvers)
