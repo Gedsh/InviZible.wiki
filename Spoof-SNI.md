@@ -1,4 +1,4 @@
-## SNI stands for Server Name Indication.
+## SNI stands for Server Name Indication
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Spoof%20SNI/Screenshot_spoof_sni_1.png)
 
