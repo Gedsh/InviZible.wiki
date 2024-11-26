@@ -26,6 +26,6 @@ Some system applications can use each other's internet connection. Also, most us
 
 Green means the application is allowed to connect to the internet, white means it is blocked.
 
-The firewall works only when DNSCrypt and/or Tor are running. Also, when the phone is in portrait orientation, you can activate standalone firewall operation. To do this, uncheck DNSCrypt and Tor if they are running. If DNSCrypt and Tor are stopped, uncheck them and press the Start button to activate standalone firewall operation. To stop the firewall when it is in standalone mode, press the Stop button on the Home screen or in the notification.
+The firewall works only when DNSCrypt and/or Tor are running. Also, when the phone is in portrait orientation, you can activate standalone firewall operation. To do this, uncheck DNSCrypt and Tor if they are running. If DNSCrypt and Tor are stopped, uncheck them and press the Start button to activate standalone firewall operation. To stop the firewall when it is in standalone mode, press the Stop button on the main screen or in the notification.
 
 You can visually monitor the status of the firewall. If the shield icon on the main application screen is blue, the firewall is running. If the shield icon is black or white, the firewall is in standby mode. If the shield icon is not displayed, the firewall is disabled.
