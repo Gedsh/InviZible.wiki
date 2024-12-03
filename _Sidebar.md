@@ -20,6 +20,7 @@
   * [Proxy mode (no root required)](https://github.com/Gedsh/InviZible/wiki/Proxy-mode-(no-root-required))
     * [InviZible and NetGuard firewall](https://github.com/Gedsh/InviZible/wiki/InviZible-and-NetGuard-firewall)
     * [InviZible and personalDNSfilter](https://github.com/Gedsh/InviZible/wiki/InviZible-and-personalDNSfilter)
+    * [InviZible and Rethink](https://github.com/Gedsh/InviZible/wiki/InviZible-and-Rethink)
 * [Configuration](https://github.com/Gedsh/InviZible/wiki/Configuration)
   * [Tor bridges](https://github.com/Gedsh/InviZible/wiki/Tor-Bridges)
     * [Using default Bridges](https://github.com/Gedsh/InviZible/wiki/Using-default-Bridges)
