@@ -23,3 +23,5 @@ You can forward all device traffic through Tor using Rethink and InviZible Pro
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-Rethink/Screenshot_invizible_rethink_8.png)
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/InviZible-Rethink/Screenshot_invizible_rethink_9.png)
+
+Note if you have activated Always on VPN in your phone’s connection settings, you should not enable Block connections without VPN, as excluded apps will be blocked from connecting to the internet.
