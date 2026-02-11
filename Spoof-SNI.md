@@ -2,7 +2,7 @@
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Spoof%20SNI/Screenshot_spoof_sni_1.png)
 
-We can use SNI spoofing when the Tor connection is blocked. You can add sites that are not blocked as SNIs. And you can connect to the Tor network using vanilla bridges or without bridges at all. There is no point in using SNI with other types of bridges, as it will have no effect.
+We can use SNI spoofing when the Tor connection is blocked. You can add sites that are not blocked as SNIs. And you can connect to the Tor network using vanilla bridges, or webtunnel bridges, or without bridges at all. There is no point in using SNI with other types of bridges, as it will have no effect.
 
 ![](https://github.com/Gedsh/InviZible/blob/master/Wiki/Screenshots/Options/Spoof%20SNI/Screenshot_spoof_sni_2.png)
 
